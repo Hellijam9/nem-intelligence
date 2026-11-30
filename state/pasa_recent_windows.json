@@ -6018,5 +6018,35 @@
     "start": "2026-12-02",
     "end": "2026-12-07",
     "found_at": "2026-11-30T03:04:12.253647"
+  },
+  {
+    "duid": "MPP_1",
+    "station": "Millmerran",
+    "owner": "Millmerran Power Partners",
+    "region": "QLD1",
+    "delta": -350,
+    "start": "2026-12-06",
+    "end": "2026-12-08",
+    "found_at": "2026-11-30T04:02:26.305953"
+  },
+  {
+    "duid": "MPP_1",
+    "station": "Millmerran",
+    "owner": "Millmerran Power Partners",
+    "region": "QLD1",
+    "delta": -170,
+    "start": "2026-12-09",
+    "end": "2026-12-10",
+    "found_at": "2026-11-30T04:02:26.305953"
+  },
+  {
+    "duid": "MCKAY1",
+    "station": "Bogong_Mackay",
+    "owner": "AGL Hydro Partnership",
+    "region": "VIC1",
+    "delta": -155,
+    "start": "2026-12-06",
+    "end": "2026-12-10",
+    "found_at": "2026-11-30T04:02:26.305953"
   }
 ]
