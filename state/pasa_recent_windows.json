@@ -6048,5 +6048,55 @@
     "start": "2026-12-06",
     "end": "2026-12-10",
     "found_at": "2026-11-30T04:02:26.305953"
+  },
+  {
+    "duid": "ER01",
+    "station": "Eraring",
+    "owner": "Origin Energy Eraring Pty Ltd",
+    "region": "NSW1",
+    "delta": -680,
+    "start": "2026-12-10",
+    "end": "2026-12-10",
+    "found_at": "2026-11-30T06:52:15.133302"
+  },
+  {
+    "duid": "ER01",
+    "station": "Eraring",
+    "owner": "Origin Energy Eraring Pty Ltd",
+    "region": "NSW1",
+    "delta": -680,
+    "start": "2026-12-13",
+    "end": "2026-12-17",
+    "found_at": "2026-11-30T06:52:15.133302"
+  },
+  {
+    "duid": "ER01",
+    "station": "Eraring",
+    "owner": "Origin Energy Eraring Pty Ltd",
+    "region": "NSW1",
+    "delta": -680,
+    "start": "2026-12-20",
+    "end": "2026-12-24",
+    "found_at": "2026-11-30T06:52:15.133302"
+  },
+  {
+    "duid": "ER01",
+    "station": "Eraring",
+    "owner": "Origin Energy Eraring Pty Ltd",
+    "region": "NSW1",
+    "delta": -260,
+    "start": "2026-12-11",
+    "end": "2026-12-12",
+    "found_at": "2026-11-30T06:52:15.133302"
+  },
+  {
+    "duid": "ER01",
+    "station": "Eraring",
+    "owner": "Origin Energy Eraring Pty Ltd",
+    "region": "NSW1",
+    "delta": -260,
+    "start": "2026-12-18",
+    "end": "2026-12-19",
+    "found_at": "2026-11-30T06:52:15.133302"
   }
 ]
