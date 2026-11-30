@@ -5948,5 +5948,15 @@
     "start": "2026-12-02",
     "end": "2026-12-03",
     "found_at": "2026-11-29T23:33:44.838116"
+  },
+  {
+    "duid": "MCKAY1",
+    "station": "Bogong_Mackay",
+    "owner": "AGL Hydro Partnership",
+    "region": "VIC1",
+    "delta": -155,
+    "start": "2026-12-04",
+    "end": "2026-12-07",
+    "found_at": "2026-11-30T00:34:00.137251"
   }
 ]
