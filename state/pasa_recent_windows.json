@@ -5958,5 +5958,45 @@
     "start": "2026-12-04",
     "end": "2026-12-07",
     "found_at": "2026-11-30T00:34:00.137251"
+  },
+  {
+    "duid": "ER01",
+    "station": "Eraring",
+    "owner": "Origin Energy Eraring Pty Ltd",
+    "region": "NSW1",
+    "delta": -350,
+    "start": "2026-12-02",
+    "end": "2026-12-07",
+    "found_at": "2026-11-30T02:04:22.120103"
+  },
+  {
+    "duid": "ER01",
+    "station": "Eraring",
+    "owner": "Origin Energy Eraring Pty Ltd",
+    "region": "NSW1",
+    "delta": -320,
+    "start": "2026-12-01",
+    "end": "2026-12-02",
+    "found_at": "2026-11-30T02:04:22.120103"
+  },
+  {
+    "duid": "TNPS1",
+    "station": "Tarong North",
+    "owner": "Stanwell Corporation Limited",
+    "region": "QLD1",
+    "delta": -220,
+    "start": "2026-12-01",
+    "end": "2026-12-04",
+    "found_at": "2026-11-30T02:04:22.120103"
+  },
+  {
+    "duid": "MPP_1",
+    "station": "Millmerran",
+    "owner": "Millmerran Power Partners",
+    "region": "QLD1",
+    "delta": -215,
+    "start": "2026-12-01",
+    "end": "2026-12-05",
+    "found_at": "2026-11-30T02:04:22.120103"
   }
 ]
