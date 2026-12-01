@@ -6158,5 +6158,15 @@
     "start": "2026-12-03",
     "end": "2026-12-09",
     "found_at": "2026-12-01T06:34:34.295116"
+  },
+  {
+    "duid": "LOYYB2",
+    "station": "Loy Yang B",
+    "owner": "Gippsland Power Pty Ltd / LYB Ventures Australia Pty Ltd / Traralgon Power Pty Ltd / Latrobe Power Pty Ltd / LYB Australia Limited",
+    "region": "VIC1",
+    "delta": -545,
+    "start": "2026-12-06",
+    "end": "2026-12-11",
+    "found_at": "2026-12-01T10:02:03.237786"
   }
 ]
