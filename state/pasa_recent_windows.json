@@ -6218,5 +6218,15 @@
     "start": "2026-12-06",
     "end": "2026-12-07",
     "found_at": "2026-12-02T07:02:12.633048"
+  },
+  {
+    "duid": "CG1",
+    "station": "Colongra",
+    "owner": "Snowy Hydro Ltd",
+    "region": "NSW1",
+    "delta": -164,
+    "start": "2026-12-06",
+    "end": "2026-12-08",
+    "found_at": "2026-12-02T10:02:33.273798"
   }
 ]
