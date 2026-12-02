@@ -6188,5 +6188,15 @@
     "start": "2026-12-08",
     "end": "2026-12-11",
     "found_at": "2026-12-02T01:02:11.386719"
+  },
+  {
+    "duid": "LYA1",
+    "station": "Loy Yang A",
+    "owner": "AGL Loy Yang Marketing Pty Ltd",
+    "region": "VIC1",
+    "delta": -560,
+    "start": "2026-12-04",
+    "end": "2026-12-05",
+    "found_at": "2026-12-02T05:34:30.555048"
   }
 ]
