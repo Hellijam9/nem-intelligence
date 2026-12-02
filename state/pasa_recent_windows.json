@@ -6198,5 +6198,25 @@
     "start": "2026-12-04",
     "end": "2026-12-05",
     "found_at": "2026-12-02T05:34:30.555048"
+  },
+  {
+    "duid": "BW03",
+    "station": "Bayswater",
+    "owner": "AGL Macquarie Pty Limited",
+    "region": "NSW1",
+    "delta": -655,
+    "start": "2026-12-21",
+    "end": "2026-12-23",
+    "found_at": "2026-12-02T07:02:12.633048"
+  },
+  {
+    "duid": "REECE1",
+    "station": "Reece",
+    "owner": "Hydro-Electric Corporation",
+    "region": "TAS1",
+    "delta": -119,
+    "start": "2026-12-06",
+    "end": "2026-12-07",
+    "found_at": "2026-12-02T07:02:12.633048"
   }
 ]
