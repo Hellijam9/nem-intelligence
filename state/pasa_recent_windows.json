@@ -6178,5 +6178,15 @@
     "start": "2026-12-08",
     "end": "2026-12-09",
     "found_at": "2026-12-01T23:33:49.058022"
+  },
+  {
+    "duid": "GSTONE1",
+    "station": "Gladstone",
+    "owner": "Gladstone Power Station Participants",
+    "region": "QLD1",
+    "delta": -240,
+    "start": "2026-12-08",
+    "end": "2026-12-11",
+    "found_at": "2026-12-02T01:02:11.386719"
   }
 ]
