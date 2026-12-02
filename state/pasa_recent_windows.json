@@ -6228,5 +6228,15 @@
     "start": "2026-12-06",
     "end": "2026-12-08",
     "found_at": "2026-12-02T10:02:33.273798"
+  },
+  {
+    "duid": "REECE1",
+    "station": "Reece",
+    "owner": "Hydro-Electric Corporation",
+    "region": "TAS1",
+    "delta": -119,
+    "start": "2026-12-04",
+    "end": "2026-12-07",
+    "found_at": "2026-12-02T18:15:15.387650"
   }
 ]
