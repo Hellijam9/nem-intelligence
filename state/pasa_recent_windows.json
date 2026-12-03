@@ -6258,5 +6258,15 @@
     "start": "2027-01-18",
     "end": "2027-01-18",
     "found_at": "2026-12-03T01:02:23.299650"
+  },
+  {
+    "duid": "MPP_1",
+    "station": "Millmerran",
+    "owner": "Millmerran Power Partners",
+    "region": "QLD1",
+    "delta": -180,
+    "start": "2026-12-09",
+    "end": "2026-12-10",
+    "found_at": "2026-12-03T01:33:34.249590"
   }
 ]
