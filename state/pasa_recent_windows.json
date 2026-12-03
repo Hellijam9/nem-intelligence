@@ -6238,5 +6238,25 @@
     "start": "2026-12-04",
     "end": "2026-12-07",
     "found_at": "2026-12-02T18:15:15.387650"
+  },
+  {
+    "duid": "SITHE01",
+    "station": "Smithfield Energy Facility",
+    "owner": "Smithfield Power Generation Pty Ltd",
+    "region": "NSW1",
+    "delta": -101,
+    "start": "2027-02-18",
+    "end": "2027-02-18",
+    "found_at": "2026-12-03T01:02:23.299650"
+  },
+  {
+    "duid": "SITHE01",
+    "station": "Smithfield Energy Facility",
+    "owner": "Smithfield Power Generation Pty Ltd",
+    "region": "NSW1",
+    "delta": 101,
+    "start": "2027-01-18",
+    "end": "2027-01-18",
+    "found_at": "2026-12-03T01:02:23.299650"
   }
 ]
