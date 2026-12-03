@@ -6328,5 +6328,35 @@
     "start": "2026-12-07",
     "end": "2026-12-11",
     "found_at": "2026-12-03T05:16:57.124724"
+  },
+  {
+    "duid": "MSTUART1",
+    "station": "Mt Stuart",
+    "owner": "Origin Energy Mt Stuart",
+    "region": "QLD1",
+    "delta": -138,
+    "start": "2027-06-02",
+    "end": "2027-06-02",
+    "found_at": "2026-12-03T10:02:33.020596"
+  },
+  {
+    "duid": "MSTUART2",
+    "station": "Mt Stuart",
+    "owner": "Origin Energy Mt Stuart",
+    "region": "QLD1",
+    "delta": -138,
+    "start": "2027-07-28",
+    "end": "2027-07-28",
+    "found_at": "2026-12-03T10:02:33.020596"
+  },
+  {
+    "duid": "MSTUART3",
+    "station": "Mt Stuart",
+    "owner": "Origin Energy Mt Stuart",
+    "region": "QLD1",
+    "delta": -132,
+    "start": "2027-05-05",
+    "end": "2027-05-05",
+    "found_at": "2026-12-03T10:02:33.020596"
   }
 ]
