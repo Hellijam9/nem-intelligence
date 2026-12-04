@@ -6378,5 +6378,25 @@
     "start": "2026-12-06",
     "end": "2026-12-08",
     "found_at": "2026-12-04T01:14:31.706051"
+  },
+  {
+    "duid": "SNB02",
+    "station": NaN,
+    "owner": "Supernode Operations Pty Ltd as the trustee for Supernode BESS 1 Project Trust",
+    "region": "QLD1",
+    "delta": -256,
+    "start": "2026-12-09",
+    "end": "2026-12-10",
+    "found_at": "2026-12-04T04:02:18.827755"
+  },
+  {
+    "duid": "TARONG#3",
+    "station": "Tarong",
+    "owner": "Stanwell Corporation Limited",
+    "region": "QLD1",
+    "delta": -170,
+    "start": "2026-12-06",
+    "end": "2026-12-08",
+    "found_at": "2026-12-04T04:02:18.827755"
   }
 ]
