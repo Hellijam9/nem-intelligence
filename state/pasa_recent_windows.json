@@ -6368,5 +6368,15 @@
     "start": "2026-12-05",
     "end": "2026-12-06",
     "found_at": "2026-12-03T23:33:45.995674"
+  },
+  {
+    "duid": "QPS5",
+    "station": "Quarantine",
+    "owner": "Origin Energy Power Limited",
+    "region": "SA1",
+    "delta": -109,
+    "start": "2026-12-06",
+    "end": "2026-12-08",
+    "found_at": "2026-12-04T01:14:31.706051"
   }
 ]
