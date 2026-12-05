@@ -6438,5 +6438,15 @@
     "start": "2026-12-06",
     "end": "2026-12-07",
     "found_at": "2026-12-04T07:02:15.784988"
+  },
+  {
+    "duid": "BW01",
+    "station": "Bayswater",
+    "owner": "AGL Macquarie Pty Limited",
+    "region": "NSW1",
+    "delta": -660,
+    "start": "2026-12-07",
+    "end": "2026-12-13",
+    "found_at": "2026-12-05T22:33:53.247481"
   }
 ]
