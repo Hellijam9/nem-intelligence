@@ -1,1 +1,30 @@
-[bid_stack] Bidmove_Complete for 20261205 not published yet - will retry on the next trigger
+[bid_stack] downloading PUBLIC_BIDMOVE_COMPLETE_20261205_0000000552422369.zip
+[bid_stack] bids: 488 DUIDs with energy price bands, 140544 per-interval volume rows; 104 DUIDs bidding to consume
+[bid_stack] dispatch: 167904 unit-interval rows
+[bid_stack] NOTE: 6 DUIDs not yet fuel-classified by AEMO (shown as Unclassified): CABESSA1, DRXNSB01, DRXNSB02, LCWF1, MVSES1, WEBESS1
+[bid_stack] stack: 142896 unit-interval-band rows from 140544 unit-intervals
+[bid_stack] load bids: 24808 unit-interval-band rows
+[bid_stack] interconnector limits: 83 peak intervals
+[bid_stack] price sensitivities: PUBLIC_PREDISPATCH_SENSITIVITIES_20261206113505_0000000552471217.zip (33 half-hours)
+[bid_stack] ST PASA unit availability: PUBLIC_STPASA_DUIDAVAILABILITY_202612061100_0000000552466797.zip
+[bid_stack] forward look: 20 region-blocks
+[bid_stack] dashboard written: /home/runner/work/nem-intelligence/nem-intelligence/docs/bidstack/index.html
+Bid stack 2026-12-05 (evening 17:00-20:30 NEM)
+NSW: peak 17:55 | sub-$300 headroom 4,815MW | most $300+: Snowy Hydro 1,403MW
+QLD: peak 17:05 | sub-$300 headroom 2,905MW | most $300+: Arrow Energy 468MW
+VIC: peak 19:10 | sub-$300 headroom 1,655MW | most $300+: Snowy Hydro 1,344MW
+SA: peak 19:35 | sub-$300 headroom 1,303MW | most $300+: AGL 338MW
+TAS: peak 20:10 | sub-$300 headroom 784MW | most $300+: Hydro Tas 564MW
+Daytime 09:00-17:00:
+NSW: <=$0 3% of intervals | 8,965MW below $0, 104MW at floor | charge bids 2,258MW
+QLD: <=$0 59% of intervals | 7,211MW below $0, 517MW at floor | charge bids 1,842MW
+VIC: <=$0 68% of intervals | 4,366MW below $0, 2MW at floor | charge bids 1,487MW
+SA: <=$0 100% of intervals | 559MW below $0, 46MW at floor | charge bids 753MW
+TAS: <=$0 64% of intervals | 519MW below $0, 48MW at floor | charge bids 0MW
+
+- SA Sun 06 Dec 19:00 (evening peak): predispatch already $9,723 on the lodged bids. Still $8,812 with 100MW less demand. Predispatch has V^^N_CNCW_1 binding ($44,100), N^^N_NIL_LTWG binding ($25,621). With 2,817MW of generation spare on paper, read it as a network limit, not the bids running out.
+- NSW week ahead (7-day predispatch, indicative): evening highs Wed 09 $1,109, Thu 10 $21,181, Fri 11 $23,000, Sat 12 $23,000.
+- QLD week ahead (7-day predispatch, indicative): evening highs Wed 09 $1,312, Thu 10 $23,200, Fri 11 $23,200, Sat 12 $20,212.
+- SA week ahead (7-day predispatch, indicative): evening highs Tue 08 $8,812, Thu 10 $20,115, Fri 11 $23,200, Sat 12 $23,200.
+- TAS week ahead (7-day predispatch, indicative): evening highs Tue 08 $4,486, Wed 09 $450, Thu 10 $564, Fri 11 $663, Sat 12 $13,968.
+- VIC week ahead (7-day predispatch, indicative): evening highs Tue 08 $4,903, Thu 10 $18,605, Fri 11 $20,934, Sat 12 $21,716.
