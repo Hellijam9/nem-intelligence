@@ -1,10 +1,7 @@
 {
-  "V-SA|Hazelwood - South Morang No.2 500 kV Line|01/12/2026 05:30|01/12/2026 15:00": "Planned - RESUBMIT",
-  "V-SA|Hazelwood - South Morang No.2 500 kV Line|02/12/2026 05:30|02/12/2026 15:00": "Planned - RESUBMIT",
-  "V-SA|Hazelwood - South Morang No.2 500 kV Line|03/12/2026 05:30|03/12/2026 15:00": "Planned - RESUBMIT",
-  "V-SA|Hazelwood - South Morang No.1 500 kV Line|11/12/2026 05:30|11/12/2026 14:00": "Planned - SUBMIT",
-  "V-SA|Hazelwood - South Morang No.1 500 kV Line|12/12/2026 05:30|12/12/2026 14:00": "Planned - SUBMIT",
-  "V-SA|Hazelwood - South Morang No.1 500 kV Line|13/12/2026 05:30|13/12/2026 14:00": "Planned - SUBMIT",
-  "V-S-MNSP1|Lower Tumut - Wagga  (51) 330 kV Line|15/12/2026 06:00|15/12/2026 17:00": "Planned - SUBMIT",
-  "V-SA|Hazelwood - Rowville 500 kV Line|16/12/2026 06:00|16/12/2026 14:00": "Planned - SUBMIT"
+  "V-SA|Hazelwood - South Morang No.2 500 kV Line|11/12/2026 05:30|11/12/2026 14:00": "Planned - RESUBMIT",
+  "V-SA|Hazelwood - South Morang No.2 500 kV Line|12/12/2026 05:30|12/12/2026 14:00": "Planned - MTLTP",
+  "V-SA|Hazelwood - South Morang No.2 500 kV Line|13/12/2026 05:30|13/12/2026 14:00": "Planned - MTLTP",
+  "V-S-MNSP1|Lower Tumut - Wagga  (51) 330 kV Line|15/12/2026 06:00|15/12/2026 17:00": "Planned - MTLTP",
+  "V-SA|Hazelwood - Rowville 500 kV Line|17/12/2026 06:00|17/12/2026 14:00": "Planned - MTLTP"
 }
