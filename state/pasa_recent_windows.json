@@ -6508,5 +6508,45 @@
     "start": "2026-12-12",
     "end": "2026-12-14",
     "found_at": "2026-12-07T02:34:29.660542"
+  },
+  {
+    "duid": "BW01",
+    "station": "Bayswater",
+    "owner": "AGL Macquarie Pty Limited",
+    "region": "NSW1",
+    "delta": 630,
+    "start": "2026-12-13",
+    "end": "2026-12-14",
+    "found_at": "2026-12-07T04:02:40.265774"
+  },
+  {
+    "duid": "DARTM1",
+    "station": "Dartmouth",
+    "owner": "AGL Hydro Partnership",
+    "region": "VIC1",
+    "delta": -140,
+    "start": "2027-05-14",
+    "end": "2027-05-21",
+    "found_at": "2026-12-07T04:02:40.265774"
+  },
+  {
+    "duid": "DARTM1",
+    "station": "Dartmouth",
+    "owner": "AGL Hydro Partnership",
+    "region": "VIC1",
+    "delta": -140,
+    "start": "2028-05-12",
+    "end": "2028-05-18",
+    "found_at": "2026-12-07T04:02:40.265774"
+  },
+  {
+    "duid": "DARTM1",
+    "station": "Dartmouth",
+    "owner": "AGL Hydro Partnership",
+    "region": "VIC1",
+    "delta": -110,
+    "start": "2029-05-11",
+    "end": "2029-05-17",
+    "found_at": "2026-12-07T04:02:40.265774"
   }
 ]
