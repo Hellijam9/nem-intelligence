@@ -6568,5 +6568,45 @@
     "start": "2026-12-09",
     "end": "2026-12-10",
     "found_at": "2026-12-07T06:35:11.265245"
+  },
+  {
+    "duid": "TALWA1",
+    "station": "Tallawarra",
+    "owner": "EnergyAustralia Tallawarra Pty Ltd",
+    "region": "NSW1",
+    "delta": 435,
+    "start": "2027-09-01",
+    "end": "2027-09-01",
+    "found_at": "2026-12-07T06:51:23.518900"
+  },
+  {
+    "duid": "TALWA1",
+    "station": "Tallawarra",
+    "owner": "EnergyAustralia Tallawarra Pty Ltd",
+    "region": "NSW1",
+    "delta": 435,
+    "start": "2027-09-21",
+    "end": "2027-09-24",
+    "found_at": "2026-12-07T06:51:23.518900"
+  },
+  {
+    "duid": "CG1",
+    "station": "Colongra",
+    "owner": "Snowy Hydro Ltd",
+    "region": "NSW1",
+    "delta": -164,
+    "start": "2026-12-13",
+    "end": "2026-12-18",
+    "found_at": "2026-12-07T06:51:23.518900"
+  },
+  {
+    "duid": "GORDON",
+    "station": "Gordon",
+    "owner": "Hydro-Electric Corporation",
+    "region": "TAS1",
+    "delta": -144,
+    "start": "2027-01-11",
+    "end": "2027-01-11",
+    "found_at": "2026-12-07T06:51:23.518900"
   }
 ]
