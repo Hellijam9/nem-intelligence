@@ -6608,5 +6608,25 @@
     "start": "2027-01-11",
     "end": "2027-01-11",
     "found_at": "2026-12-07T06:51:23.518900"
+  },
+  {
+    "duid": "KPP_1",
+    "station": "Kogan Creek",
+    "owner": "Kogan Creek Power Station Pty Ltd",
+    "region": "QLD1",
+    "delta": -395,
+    "start": "2026-12-17",
+    "end": "2026-12-26",
+    "found_at": "2026-12-07T10:02:22.482789"
+  },
+  {
+    "duid": "GSTONE4",
+    "station": "Gladstone",
+    "owner": "Gladstone Power Station Participants",
+    "region": "QLD1",
+    "delta": -280,
+    "start": "2026-12-13",
+    "end": "2026-12-13",
+    "found_at": "2026-12-07T10:02:22.482789"
   }
 ]
