@@ -6648,5 +6648,185 @@
     "start": "2026-12-27",
     "end": "2027-01-27",
     "found_at": "2026-12-08T01:02:40.975628"
+  },
+  {
+    "duid": "ERB01",
+    "station": "Eraring Battery Energy Storage System",
+    "owner": "Origin Energy Electricity Limited",
+    "region": "NSW1",
+    "delta": 460,
+    "start": "2026-12-18",
+    "end": "2026-12-18",
+    "found_at": "2026-12-08T04:02:41.514527"
+  },
+  {
+    "duid": "YWPS1",
+    "station": "Yallourn",
+    "owner": "EnergyAustralia Yallourn Pty Ltd",
+    "region": "VIC1",
+    "delta": -345,
+    "start": "2027-08-21",
+    "end": "2027-08-25",
+    "found_at": "2026-12-08T04:02:41.514527"
+  },
+  {
+    "duid": "YWPS1",
+    "station": "Yallourn",
+    "owner": "EnergyAustralia Yallourn Pty Ltd",
+    "region": "VIC1",
+    "delta": 345,
+    "start": "2027-07-24",
+    "end": "2027-07-28",
+    "found_at": "2026-12-08T04:02:41.514527"
+  },
+  {
+    "duid": "YWPS2",
+    "station": "Yallourn",
+    "owner": "EnergyAustralia Yallourn Pty Ltd",
+    "region": "VIC1",
+    "delta": -340,
+    "start": "2027-03-20",
+    "end": "2027-03-23",
+    "found_at": "2026-12-08T04:02:41.514527"
+  },
+  {
+    "duid": "YWPS2",
+    "station": "Yallourn",
+    "owner": "EnergyAustralia Yallourn Pty Ltd",
+    "region": "VIC1",
+    "delta": -340,
+    "start": "2027-09-04",
+    "end": "2027-09-10",
+    "found_at": "2026-12-08T04:02:41.514527"
+  },
+  {
+    "duid": "YWPS2",
+    "station": "Yallourn",
+    "owner": "EnergyAustralia Yallourn Pty Ltd",
+    "region": "VIC1",
+    "delta": 340,
+    "start": "2027-09-25",
+    "end": "2027-10-01",
+    "found_at": "2026-12-08T04:02:41.514527"
+  },
+  {
+    "duid": "YWPS2",
+    "station": "Yallourn",
+    "owner": "EnergyAustralia Yallourn Pty Ltd",
+    "region": "VIC1",
+    "delta": 340,
+    "start": "2028-03-04",
+    "end": "2028-03-10",
+    "found_at": "2026-12-08T04:02:41.514527"
+  },
+  {
+    "duid": "YWPS1",
+    "station": "Yallourn",
+    "owner": "EnergyAustralia Yallourn Pty Ltd",
+    "region": "VIC1",
+    "delta": -330,
+    "start": "2027-04-10",
+    "end": "2027-04-23",
+    "found_at": "2026-12-08T04:02:41.514527"
+  },
+  {
+    "duid": "YWPS1",
+    "station": "Yallourn",
+    "owner": "EnergyAustralia Yallourn Pty Ltd",
+    "region": "VIC1",
+    "delta": -330,
+    "start": "2027-05-01",
+    "end": "2027-05-13",
+    "found_at": "2026-12-08T04:02:41.514527"
+  },
+  {
+    "duid": "YWPS1",
+    "station": "Yallourn",
+    "owner": "EnergyAustralia Yallourn Pty Ltd",
+    "region": "VIC1",
+    "delta": -330,
+    "start": "2027-11-27",
+    "end": "2027-11-30",
+    "found_at": "2026-12-08T04:02:41.514527"
+  },
+  {
+    "duid": "YWPS1",
+    "station": "Yallourn",
+    "owner": "EnergyAustralia Yallourn Pty Ltd",
+    "region": "VIC1",
+    "delta": -330,
+    "start": "2028-03-11",
+    "end": "2028-03-15",
+    "found_at": "2026-12-08T04:02:41.514527"
+  },
+  {
+    "duid": "YWPS1",
+    "station": "Yallourn",
+    "owner": "EnergyAustralia Yallourn Pty Ltd",
+    "region": "VIC1",
+    "delta": 330,
+    "start": "2027-10-16",
+    "end": "2027-10-22",
+    "found_at": "2026-12-08T04:02:41.514527"
+  },
+  {
+    "duid": "YWPS1",
+    "station": "Yallourn",
+    "owner": "EnergyAustralia Yallourn Pty Ltd",
+    "region": "VIC1",
+    "delta": 330,
+    "start": "2028-03-25",
+    "end": "2028-03-31",
+    "found_at": "2026-12-08T04:02:41.514527"
+  },
+  {
+    "duid": "YWPS2",
+    "station": "Yallourn",
+    "owner": "EnergyAustralia Yallourn Pty Ltd",
+    "region": "VIC1",
+    "delta": -330,
+    "start": "2028-02-19",
+    "end": "2028-02-25",
+    "found_at": "2026-12-08T04:02:41.514527"
+  },
+  {
+    "duid": "YWPS1",
+    "station": "Yallourn",
+    "owner": "EnergyAustralia Yallourn Pty Ltd",
+    "region": "VIC1",
+    "delta": -320,
+    "start": "2027-12-01",
+    "end": "2027-12-03",
+    "found_at": "2026-12-08T04:02:41.514527"
+  },
+  {
+    "duid": "YWPS1",
+    "station": "Yallourn",
+    "owner": "EnergyAustralia Yallourn Pty Ltd",
+    "region": "VIC1",
+    "delta": 320,
+    "start": "2026-12-19",
+    "end": "2027-01-26",
+    "found_at": "2026-12-08T04:02:41.514527"
+  },
+  {
+    "duid": "YWPS1",
+    "station": "Yallourn",
+    "owner": "EnergyAustralia Yallourn Pty Ltd",
+    "region": "VIC1",
+    "delta": 320,
+    "start": "2028-01-08",
+    "end": "2028-01-12",
+    "found_at": "2026-12-08T04:02:41.514527"
+  },
+  {
+    "duid": "YWPS2",
+    "station": "Yallourn",
+    "owner": "EnergyAustralia Yallourn Pty Ltd",
+    "region": "VIC1",
+    "delta": 315,
+    "start": "2027-03-13",
+    "end": "2027-03-15",
+    "found_at": "2026-12-08T04:02:41.514527"
   }
 ]
