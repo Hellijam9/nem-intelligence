@@ -6828,5 +6828,25 @@
     "start": "2027-03-13",
     "end": "2027-03-15",
     "found_at": "2026-12-08T04:02:41.514527"
+  },
+  {
+    "duid": "LOYYB2",
+    "station": "Loy Yang B",
+    "owner": "Gippsland Power Pty Ltd / LYB Ventures Australia Pty Ltd / Traralgon Power Pty Ltd / Latrobe Power Pty Ltd / LYB Australia Limited",
+    "region": "VIC1",
+    "delta": 580,
+    "start": "2026-12-11",
+    "end": "2026-12-12",
+    "found_at": "2026-12-08T06:34:52.347623"
+  },
+  {
+    "duid": "MPP_1",
+    "station": "Millmerran",
+    "owner": "Millmerran Power Partners",
+    "region": "QLD1",
+    "delta": -350,
+    "start": "2026-12-12",
+    "end": "2026-12-14",
+    "found_at": "2026-12-08T06:34:52.347623"
   }
 ]
