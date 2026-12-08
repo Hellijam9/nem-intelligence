@@ -6638,5 +6638,15 @@
     "start": "2026-12-09",
     "end": "2026-12-10",
     "found_at": "2026-12-07T22:34:01.762869"
+  },
+  {
+    "duid": "KPP_1",
+    "station": "Kogan Creek",
+    "owner": "Kogan Creek Power Station Pty Ltd",
+    "region": "QLD1",
+    "delta": -395,
+    "start": "2026-12-27",
+    "end": "2027-01-27",
+    "found_at": "2026-12-08T01:02:40.975628"
   }
 ]
