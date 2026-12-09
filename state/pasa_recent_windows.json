@@ -7218,5 +7218,95 @@
     "start": "2026-12-14",
     "end": "2026-12-17",
     "found_at": "2026-12-09T06:05:17.090552"
+  },
+  {
+    "duid": "MCKAY1",
+    "station": "Bogong_Mackay",
+    "owner": "AGL Hydro Partnership",
+    "region": "VIC1",
+    "delta": -300,
+    "start": "2028-04-03",
+    "end": "2028-04-10",
+    "found_at": "2026-12-09T07:02:23.243308"
+  },
+  {
+    "duid": "MCKAY1",
+    "station": "Bogong_Mackay",
+    "owner": "AGL Hydro Partnership",
+    "region": "VIC1",
+    "delta": -300,
+    "start": "2028-05-06",
+    "end": "2028-05-11",
+    "found_at": "2026-12-09T07:02:23.243308"
+  },
+  {
+    "duid": "MCKAY1",
+    "station": "Bogong_Mackay",
+    "owner": "AGL Hydro Partnership",
+    "region": "VIC1",
+    "delta": 300,
+    "start": "2028-04-13",
+    "end": "2028-04-25",
+    "found_at": "2026-12-09T07:02:23.243308"
+  },
+  {
+    "duid": "MCKAY1",
+    "station": "Bogong_Mackay",
+    "owner": "AGL Hydro Partnership",
+    "region": "VIC1",
+    "delta": 300,
+    "start": "2028-07-10",
+    "end": "2028-07-20",
+    "found_at": "2026-12-09T07:02:23.243308"
+  },
+  {
+    "duid": "TB3B1",
+    "station": "",
+    "owner": "",
+    "region": "SA1",
+    "delta": 199,
+    "start": "2027-01-16",
+    "end": "2027-03-06",
+    "found_at": "2026-12-09T07:02:23.243308"
+  },
+  {
+    "duid": "DARTM1",
+    "station": "Dartmouth",
+    "owner": "AGL Hydro Partnership",
+    "region": "VIC1",
+    "delta": -140,
+    "start": "2028-03-08",
+    "end": "2028-03-08",
+    "found_at": "2026-12-09T07:02:23.243308"
+  },
+  {
+    "duid": "DARTM1",
+    "station": "Dartmouth",
+    "owner": "AGL Hydro Partnership",
+    "region": "VIC1",
+    "delta": -140,
+    "start": "2028-04-18",
+    "end": "2028-05-11",
+    "found_at": "2026-12-09T07:02:23.243308"
+  },
+  {
+    "duid": "DARTM1",
+    "station": "Dartmouth",
+    "owner": "AGL Hydro Partnership",
+    "region": "VIC1",
+    "delta": -140,
+    "start": "2028-05-19",
+    "end": "2028-05-25",
+    "found_at": "2026-12-09T07:02:23.243308"
+  },
+  {
+    "duid": "DARTM1",
+    "station": "Dartmouth",
+    "owner": "AGL Hydro Partnership",
+    "region": "VIC1",
+    "delta": 140,
+    "start": "2028-03-06",
+    "end": "2028-03-06",
+    "found_at": "2026-12-09T07:02:23.243308"
   }
 ]
