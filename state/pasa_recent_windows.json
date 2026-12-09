@@ -7058,5 +7058,155 @@
     "start": "2026-12-13",
     "end": "2026-12-15",
     "found_at": "2026-12-09T01:33:25.080661"
+  },
+  {
+    "duid": "LYA1",
+    "station": "Loy Yang A",
+    "owner": "AGL Loy Yang Marketing Pty Ltd",
+    "region": "VIC1",
+    "delta": -560,
+    "start": "2027-11-09",
+    "end": "2027-11-27",
+    "found_at": "2026-12-09T03:23:52.649182"
+  },
+  {
+    "duid": "LYA1",
+    "station": "Loy Yang A",
+    "owner": "AGL Loy Yang Marketing Pty Ltd",
+    "region": "VIC1",
+    "delta": 560,
+    "start": "2027-09-29",
+    "end": "2027-10-07",
+    "found_at": "2026-12-09T03:23:52.649182"
+  },
+  {
+    "duid": "LYA3",
+    "station": "Loy Yang A",
+    "owner": "AGL Loy Yang Marketing Pty Ltd",
+    "region": "VIC1",
+    "delta": -560,
+    "start": "2027-09-03",
+    "end": "2027-10-15",
+    "found_at": "2026-12-09T03:23:52.649182"
+  },
+  {
+    "duid": "LYA3",
+    "station": "Loy Yang A",
+    "owner": "AGL Loy Yang Marketing Pty Ltd",
+    "region": "VIC1",
+    "delta": 560,
+    "start": "2027-10-28",
+    "end": "2027-11-27",
+    "found_at": "2026-12-09T03:23:52.649182"
+  },
+  {
+    "duid": "LYA4",
+    "station": "Loy Yang A",
+    "owner": "AGL Loy Yang Marketing Pty Ltd",
+    "region": "VIC1",
+    "delta": -560,
+    "start": "2027-04-08",
+    "end": "2027-04-08",
+    "found_at": "2026-12-09T03:23:52.649182"
+  },
+  {
+    "duid": "LYA4",
+    "station": "Loy Yang A",
+    "owner": "AGL Loy Yang Marketing Pty Ltd",
+    "region": "VIC1",
+    "delta": -560,
+    "start": "2027-04-18",
+    "end": "2027-04-28",
+    "found_at": "2026-12-09T03:23:52.649182"
+  },
+  {
+    "duid": "LYA4",
+    "station": "Loy Yang A",
+    "owner": "AGL Loy Yang Marketing Pty Ltd",
+    "region": "VIC1",
+    "delta": -560,
+    "start": "2028-03-30",
+    "end": "2028-04-09",
+    "found_at": "2026-12-09T03:23:52.649182"
+  },
+  {
+    "duid": "LYA4",
+    "station": "Loy Yang A",
+    "owner": "AGL Loy Yang Marketing Pty Ltd",
+    "region": "VIC1",
+    "delta": 560,
+    "start": "2028-03-16",
+    "end": "2028-03-25",
+    "found_at": "2026-12-09T03:23:52.649182"
+  },
+  {
+    "duid": "LYA1",
+    "station": "Loy Yang A",
+    "owner": "AGL Loy Yang Marketing Pty Ltd",
+    "region": "VIC1",
+    "delta": -540,
+    "start": "2027-11-28",
+    "end": "2027-11-29",
+    "found_at": "2026-12-09T03:23:52.649182"
+  },
+  {
+    "duid": "LYA3",
+    "station": "Loy Yang A",
+    "owner": "AGL Loy Yang Marketing Pty Ltd",
+    "region": "VIC1",
+    "delta": -540,
+    "start": "2026-12-18",
+    "end": "2026-12-21",
+    "found_at": "2026-12-09T03:23:52.649182"
+  },
+  {
+    "duid": "LYA3",
+    "station": "Loy Yang A",
+    "owner": "AGL Loy Yang Marketing Pty Ltd",
+    "region": "VIC1",
+    "delta": 540,
+    "start": "2027-11-28",
+    "end": "2027-12-08",
+    "found_at": "2026-12-09T03:23:52.649182"
+  },
+  {
+    "duid": "LYA2",
+    "station": "Loy Yang A",
+    "owner": "AGL Loy Yang Marketing Pty Ltd",
+    "region": "VIC1",
+    "delta": -530,
+    "start": "2028-04-20",
+    "end": "2028-04-30",
+    "found_at": "2026-12-09T03:23:52.649182"
+  },
+  {
+    "duid": "LYA2",
+    "station": "Loy Yang A",
+    "owner": "AGL Loy Yang Marketing Pty Ltd",
+    "region": "VIC1",
+    "delta": 530,
+    "start": "2027-09-11",
+    "end": "2027-09-20",
+    "found_at": "2026-12-09T03:23:52.649182"
+  },
+  {
+    "duid": "LYA2",
+    "station": "Loy Yang A",
+    "owner": "AGL Loy Yang Marketing Pty Ltd",
+    "region": "VIC1",
+    "delta": 530,
+    "start": "2028-04-02",
+    "end": "2028-04-12",
+    "found_at": "2026-12-09T03:23:52.649182"
+  },
+  {
+    "duid": "MCKAY1",
+    "station": "Bogong_Mackay",
+    "owner": "AGL Hydro Partnership",
+    "region": "VIC1",
+    "delta": -140,
+    "start": "2026-12-13",
+    "end": "2026-12-15",
+    "found_at": "2026-12-09T03:23:52.649182"
   }
 ]
