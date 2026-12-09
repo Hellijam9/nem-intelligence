@@ -7038,5 +7038,25 @@
     "start": "2027-04-10",
     "end": "2027-04-22",
     "found_at": "2026-12-09T01:02:02.413584"
+  },
+  {
+    "duid": "MCKAY1",
+    "station": "Bogong_Mackay",
+    "owner": "AGL Hydro Partnership",
+    "region": "VIC1",
+    "delta": -140,
+    "start": "2026-12-14",
+    "end": "2026-12-16",
+    "found_at": "2026-12-09T01:33:25.080661"
+  },
+  {
+    "duid": "LVES1",
+    "station": "Latrobe Valley BESS",
+    "owner": "Tilt Renewables Australia Pty Ltd",
+    "region": "VIC1",
+    "delta": -100,
+    "start": "2026-12-13",
+    "end": "2026-12-15",
+    "found_at": "2026-12-09T01:33:25.080661"
   }
 ]
