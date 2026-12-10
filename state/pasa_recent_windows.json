@@ -7358,5 +7358,15 @@
     "start": "2026-12-12",
     "end": "2026-12-14",
     "found_at": "2026-12-10T07:34:24.537548"
+  },
+  {
+    "duid": "SWAN_E",
+    "station": "Swanbank E",
+    "owner": "CleanCo Queensland Limited",
+    "region": "QLD1",
+    "delta": -350,
+    "start": "2026-12-12",
+    "end": "2026-12-13",
+    "found_at": "2026-12-10T22:33:45.116708"
   }
 ]
