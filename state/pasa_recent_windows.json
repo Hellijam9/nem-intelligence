@@ -7328,5 +7328,35 @@
     "start": "2026-12-16",
     "end": "2026-12-16",
     "found_at": "2026-12-09T22:34:11.823147"
+  },
+  {
+    "duid": "ERB01",
+    "station": "Eraring Battery Energy Storage System",
+    "owner": "Origin Energy Electricity Limited",
+    "region": "NSW1",
+    "delta": 460,
+    "start": "2026-12-16",
+    "end": "2026-12-16",
+    "found_at": "2026-12-10T07:34:24.537548"
+  },
+  {
+    "duid": "ERB01",
+    "station": "Eraring Battery Energy Storage System",
+    "owner": "Origin Energy Electricity Limited",
+    "region": "NSW1",
+    "delta": 460,
+    "start": "2026-12-17",
+    "end": "2026-12-17",
+    "found_at": "2026-12-10T07:34:24.537548"
+  },
+  {
+    "duid": "ERB02",
+    "station": "",
+    "owner": "",
+    "region": "",
+    "delta": 240,
+    "start": "2026-12-12",
+    "end": "2026-12-14",
+    "found_at": "2026-12-10T07:34:24.537548"
   }
 ]
