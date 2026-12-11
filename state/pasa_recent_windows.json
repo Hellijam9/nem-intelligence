@@ -7378,5 +7378,35 @@
     "start": "2026-12-12",
     "end": "2026-12-13",
     "found_at": "2026-12-11T02:34:44.023173"
+  },
+  {
+    "duid": "HUNTER2",
+    "station": "Hunter Power Station",
+    "owner": "Snowy Hydro Limited",
+    "region": "NSW1",
+    "delta": 330,
+    "start": "2026-12-13",
+    "end": "2026-12-22",
+    "found_at": "2026-12-11T04:02:26.223096"
+  },
+  {
+    "duid": "SMFBESS1",
+    "station": "",
+    "owner": "",
+    "region": "SA1",
+    "delta": 120,
+    "start": "2026-12-16",
+    "end": "2026-12-16",
+    "found_at": "2026-12-11T04:02:26.223096"
+  },
+  {
+    "duid": "SMFBESS2",
+    "station": "",
+    "owner": "",
+    "region": "SA1",
+    "delta": 120,
+    "start": "2026-12-16",
+    "end": "2026-12-16",
+    "found_at": "2026-12-11T04:02:26.223096"
   }
 ]
