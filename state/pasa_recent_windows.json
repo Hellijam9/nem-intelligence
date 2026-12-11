@@ -7368,5 +7368,15 @@
     "start": "2026-12-12",
     "end": "2026-12-13",
     "found_at": "2026-12-10T22:33:45.116708"
+  },
+  {
+    "duid": "STAN-2",
+    "station": "Stanwell",
+    "owner": "Stanwell Corporation Limited",
+    "region": "QLD1",
+    "delta": 365,
+    "start": "2026-12-12",
+    "end": "2026-12-13",
+    "found_at": "2026-12-11T02:34:44.023173"
   }
 ]
