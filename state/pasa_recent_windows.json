@@ -7488,5 +7488,25 @@
     "start": "2026-12-16",
     "end": "2026-12-17",
     "found_at": "2026-12-11T17:33:22.423482"
+  },
+  {
+    "duid": "UPPTUMUT",
+    "station": "Upper Tumut",
+    "owner": "Snowy Hydro Ltd",
+    "region": "NSW1",
+    "delta": 147,
+    "start": "2026-12-13",
+    "end": "2026-12-14",
+    "found_at": "2026-12-11T22:33:50.265051"
+  },
+  {
+    "duid": "UPPTUMUT",
+    "station": "Upper Tumut",
+    "owner": "Snowy Hydro Ltd",
+    "region": "NSW1",
+    "delta": 145,
+    "start": "2026-12-13",
+    "end": "2026-12-13",
+    "found_at": "2026-12-11T22:33:50.265051"
   }
 ]
