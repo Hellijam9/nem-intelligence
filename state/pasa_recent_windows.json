@@ -7418,5 +7418,55 @@
     "start": "2027-01-16",
     "end": "2027-03-06",
     "found_at": "2026-12-11T07:02:02.092374"
+  },
+  {
+    "duid": "MPP_1",
+    "station": "Millmerran",
+    "owner": "Millmerran Power Partners",
+    "region": "QLD1",
+    "delta": 350,
+    "start": "2026-12-13",
+    "end": "2026-12-13",
+    "found_at": "2026-12-11T08:59:19.803879"
+  },
+  {
+    "duid": "URANQ12",
+    "station": "Uranquinty",
+    "owner": "Origin Energy Uranquinty Power Pty Ltd",
+    "region": "NSW1",
+    "delta": -162,
+    "start": "2026-12-16",
+    "end": "2026-12-16",
+    "found_at": "2026-12-11T08:59:19.803879"
+  },
+  {
+    "duid": "URANQ14",
+    "station": "Uranquinty",
+    "owner": "Origin Energy Uranquinty Power Pty Ltd",
+    "region": "NSW1",
+    "delta": -162,
+    "start": "2026-12-16",
+    "end": "2026-12-16",
+    "found_at": "2026-12-11T08:59:19.803879"
+  },
+  {
+    "duid": "URANQ13",
+    "station": "Uranquinty",
+    "owner": "Origin Energy Uranquinty Power Pty Ltd",
+    "region": "NSW1",
+    "delta": -161,
+    "start": "2026-12-16",
+    "end": "2026-12-16",
+    "found_at": "2026-12-11T08:59:19.803879"
+  },
+  {
+    "duid": "URANQ11",
+    "station": "Uranquinty",
+    "owner": "Origin Energy Uranquinty Power Pty Ltd",
+    "region": "NSW1",
+    "delta": -159,
+    "start": "2026-12-16",
+    "end": "2026-12-16",
+    "found_at": "2026-12-11T08:59:19.803879"
   }
 ]
