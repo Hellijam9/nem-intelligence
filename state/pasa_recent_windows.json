@@ -7558,5 +7558,15 @@
     "start": "2027-03-15",
     "end": "2027-03-19",
     "found_at": "2026-12-12T05:23:23.609618"
+  },
+  {
+    "duid": "TUMUT3",
+    "station": "Tumut3",
+    "owner": "Snowy Hydro Ltd",
+    "region": "NSW1",
+    "delta": 164,
+    "start": "2026-12-17",
+    "end": "2026-12-17",
+    "found_at": "2026-12-12T07:04:44.112467"
   }
 ]
