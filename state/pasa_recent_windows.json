@@ -7508,5 +7508,55 @@
     "start": "2026-12-13",
     "end": "2026-12-13",
     "found_at": "2026-12-11T22:33:50.265051"
+  },
+  {
+    "duid": "TUMUT3",
+    "station": "Tumut3",
+    "owner": "Snowy Hydro Ltd",
+    "region": "NSW1",
+    "delta": -600,
+    "start": "2026-12-18",
+    "end": "2026-12-18",
+    "found_at": "2026-12-12T05:23:23.609618"
+  },
+  {
+    "duid": "TUMUT3",
+    "station": "Tumut3",
+    "owner": "Snowy Hydro Ltd",
+    "region": "NSW1",
+    "delta": 600,
+    "start": "2026-12-15",
+    "end": "2026-12-15",
+    "found_at": "2026-12-12T05:23:23.609618"
+  },
+  {
+    "duid": "UPPTUMUT",
+    "station": "Upper Tumut",
+    "owner": "Snowy Hydro Ltd",
+    "region": "NSW1",
+    "delta": -180,
+    "start": "2027-01-19",
+    "end": "2027-01-22",
+    "found_at": "2026-12-12T05:23:23.609618"
+  },
+  {
+    "duid": "LNGS1",
+    "station": "Laverton North",
+    "owner": "Snowy Hydro Ltd",
+    "region": "VIC1",
+    "delta": 151,
+    "start": "2027-03-08",
+    "end": "2027-03-12",
+    "found_at": "2026-12-12T05:23:23.609618"
+  },
+  {
+    "duid": "LNGS2",
+    "station": "Laverton North",
+    "owner": "Snowy Hydro Ltd",
+    "region": "VIC1",
+    "delta": 151,
+    "start": "2027-03-15",
+    "end": "2027-03-19",
+    "found_at": "2026-12-12T05:23:23.609618"
   }
 ]
