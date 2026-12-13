@@ -7608,5 +7608,35 @@
     "start": "2026-12-18",
     "end": "2026-12-19",
     "found_at": "2026-12-13T08:34:41.961450"
+  },
+  {
+    "duid": "TUMUT3",
+    "station": "Tumut3",
+    "owner": "Snowy Hydro Ltd",
+    "region": "NSW1",
+    "delta": -165,
+    "start": "2026-12-18",
+    "end": "2026-12-19",
+    "found_at": "2026-12-13T18:33:09.122171"
+  },
+  {
+    "duid": "TUMUT3",
+    "station": "Tumut3",
+    "owner": "Snowy Hydro Ltd",
+    "region": "NSW1",
+    "delta": -165,
+    "start": "2026-12-19",
+    "end": "2026-12-20",
+    "found_at": "2026-12-13T18:33:09.122171"
+  },
+  {
+    "duid": "TUMUT3",
+    "station": "Tumut3",
+    "owner": "Snowy Hydro Ltd",
+    "region": "NSW1",
+    "delta": -164,
+    "start": "2026-12-19",
+    "end": "2026-12-19",
+    "found_at": "2026-12-13T18:33:09.122171"
   }
 ]
