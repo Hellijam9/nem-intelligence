@@ -21493,3 +21493,268 @@ date,block,region,portfolio,avail_mw,hi300_mw,hi1000_mw,hi5000_mw,pivotal_frac
 2026-12-11,overnight,VIC1,Shell Energy Retail,337.6,104.2,54.2,54.2,0.0
 2026-12-11,overnight,VIC1,Snowy Hydro,1713.6,1404.5,1404.5,1404.5,0.0
 2026-12-11,overnight,VIC1,Terrang BESS Asset Co,100.0,2.1,2.1,2.1,0.0
+2026-12-12,morning,NSW1,AGL,1371.1,1.1,1.1,1.1,0.0
+2026-12-12,morning,NSW1,Akaysha,546.6,134.9,62.6,62.6,0.0
+2026-12-12,morning,NSW1,Delta Electricity,1320.0,120.0,120.0,120.0,0.0
+2026-12-12,morning,NSW1,Energy Australia,1810.4,265.4,252.0,252.0,0.0
+2026-12-12,morning,NSW1,Limondale Battery,50.0,5.7,2.7,0.0,0.0
+2026-12-12,morning,NSW1,NEOEN,51.7,49.3,0.0,0.0,0.0
+2026-12-12,morning,NSW1,Orana ProjectCo,210.8,1.0,0.0,0.0,0.0
+2026-12-12,morning,NSW1,Origin Energy,2907.9,849.9,779.9,779.9,0.0
+2026-12-12,morning,NSW1,Shell Energy Retail,60.0,39.5,12.0,12.0,0.0
+2026-12-12,morning,NSW1,Snowy Hydro,2955.2,1766.6,1668.7,1668.7,0.0
+2026-12-12,morning,NSW1,Williamsdale BESS Project Co,143.9,0.0,0.0,0.0,0.0
+2026-12-12,morning,QLD1,AGL Sales (Queensland Electricity),82.2,82.2,56.4,56.4,0.0
+2026-12-12,morning,QLD1,Akaysha,84.4,14.0,6.2,6.2,0.0
+2026-12-12,morning,QLD1,Alinta Energy,526.3,471.3,186.1,186.1,0.0
+2026-12-12,morning,QLD1,Arrow Energy,480.5,480.5,480.5,480.5,0.0
+2026-12-12,morning,QLD1,Brendale Battery ProjectCo,144.4,11.0,0.0,0.0,0.0
+2026-12-12,morning,QLD1,CS Energy,1952.0,276.8,165.9,165.9,0.0
+2026-12-12,morning,QLD1,Callide Power Trading,769.0,33.7,33.7,33.7,0.0
+2026-12-12,morning,QLD1,CleanCo,353.0,124.1,0.0,0.0,0.0
+2026-12-12,morning,QLD1,ERM Power,123.6,123.6,123.6,111.6,0.0
+2026-12-12,morning,QLD1,Iberdrola Australia Energy Markets,100.9,87.0,78.3,78.3,0.0
+2026-12-12,morning,QLD1,InterGen,397.1,0.0,0.0,0.0,0.0
+2026-12-12,morning,QLD1,NEOEN,274.2,177.6,0.0,0.0,0.0
+2026-12-12,morning,QLD1,Origin Energy,462.9,432.9,432.9,432.9,0.0
+2026-12-12,morning,QLD1,Stanwell Corp,2816.8,181.7,181.7,181.7,0.0
+2026-12-12,morning,QLD1,Supernode Operations,520.0,348.6,248.6,248.6,0.0
+2026-12-12,morning,QLD1,Woolooga BESS Fund,222.0,221.8,7.9,7.9,0.0
+2026-12-12,morning,SA1,AGL,200.0,150.0,150.0,150.0,0.0
+2026-12-12,morning,SA1,AGL SA Generation,193.0,97.8,97.8,97.8,0.0
+2026-12-12,morning,SA1,Bungama Project (Solar) Operations Pty Ltd ATF Bungama Project (Solar) Operation,149.9,142.4,77.4,2.5,0.0
+2026-12-12,morning,SA1,ENGIE,316.4,203.9,203.9,203.9,0.0
+2026-12-12,morning,SA1,Energy Australia,165.0,165.0,165.0,165.0,0.0
+2026-12-12,morning,SA1,Epic Energy,68.7,12.9,0.4,0.4,0.0
+2026-12-12,morning,SA1,NEOEN,195.2,193.3,30.2,30.2,0.0
+2026-12-12,morning,SA1,Nexif Energy,129.5,114.5,114.5,43.0,0.0
+2026-12-12,morning,SA1,Origin Energy,401.6,297.9,297.9,297.9,0.0
+2026-12-12,morning,SA1,Snowy Hydro,122.0,122.0,122.0,122.0,0.0
+2026-12-12,morning,SA1,Zen Energy,83.6,26.2,0.0,0.0,0.0
+2026-12-12,morning,TAS1,Aurora Energy,73.0,73.0,73.0,73.0,0.0
+2026-12-12,morning,TAS1,Hydro Tas,1560.0,113.4,0.0,0.0,1.0
+2026-12-12,morning,VIC1,AGL,2388.1,441.3,180.3,180.3,0.0
+2026-12-12,morning,VIC1,Alinta Energy,1148.0,0.0,0.0,0.0,0.0
+2026-12-12,morning,VIC1,Energy Australia,1507.0,447.0,447.0,447.0,0.0
+2026-12-12,morning,VIC1,Equis Energy (Aust),329.4,126.6,126.6,0.0,0.0
+2026-12-12,morning,VIC1,NEOEN,58.2,42.0,20.8,0.0,0.0
+2026-12-12,morning,VIC1,Origin Energy,824.3,699.5,699.5,699.5,0.0
+2026-12-12,morning,VIC1,SEC Energy,140.1,140.1,60.3,60.3,0.0
+2026-12-12,morning,VIC1,Shell Energy Retail,127.9,60.0,40.0,40.0,0.0
+2026-12-12,morning,VIC1,Snowy Hydro,1696.4,1609.1,1606.2,1606.2,0.0
+2026-12-12,morning,VIC1,Terrang BESS Asset Co,75.6,3.3,3.3,0.0,0.0
+2026-12-12,daytime,NSW1,AGL,1415.0,45.0,45.0,45.0,0.0
+2026-12-12,daytime,NSW1,AGL Liddell BESS,487.3,487.3,478.0,478.0,0.0
+2026-12-12,daytime,NSW1,Akaysha,847.9,98.1,0.2,0.2,0.0
+2026-12-12,daytime,NSW1,Delta Electricity,1312.1,116.9,116.9,116.9,0.0
+2026-12-12,daytime,NSW1,Energy Australia,1840.0,330.6,315.0,315.0,0.0
+2026-12-12,daytime,NSW1,Iberdrola Australia Wallgrove,50.0,50.0,50.0,50.0,0.0
+2026-12-12,daytime,NSW1,Limondale Battery,50.0,0.5,0.0,0.0,0.0
+2026-12-12,daytime,NSW1,NEOEN,97.7,91.5,0.0,0.0,0.0
+2026-12-12,daytime,NSW1,NESF BESS 1,200.0,95.3,0.0,0.0,0.0
+2026-12-12,daytime,NSW1,Orana ProjectCo,415.0,73.5,0.0,0.0,0.0
+2026-12-12,daytime,NSW1,Origin Energy,2985.6,862.9,862.9,862.9,0.0
+2026-12-12,daytime,NSW1,Shell Energy Retail,59.9,38.0,0.0,0.0,0.0
+2026-12-12,daytime,NSW1,Smithfield BESS,65.0,60.9,60.9,60.9,0.0
+2026-12-12,daytime,NSW1,Snowy Hydro,3169.7,2142.0,2024.8,2024.8,0.0
+2026-12-12,daytime,NSW1,Williamsdale BESS Project Co,221.2,11.0,9.1,9.1,0.0
+2026-12-12,daytime,QLD1,AGL Sales (Queensland Electricity),97.0,96.3,23.6,23.6,0.0
+2026-12-12,daytime,QLD1,Akaysha,152.0,1.6,1.6,1.6,0.0
+2026-12-12,daytime,QLD1,Alinta Energy,519.1,409.1,182.7,182.7,0.0
+2026-12-12,daytime,QLD1,Arrow Energy,453.9,439.7,439.7,439.7,0.0
+2026-12-12,daytime,QLD1,Brendale Battery ProjectCo,205.0,0.0,0.0,0.0,0.0
+2026-12-12,daytime,QLD1,CS Energy,2190.4,441.7,258.8,258.8,0.0
+2026-12-12,daytime,QLD1,Callide Power Trading,752.9,27.3,27.3,27.3,0.0
+2026-12-12,daytime,QLD1,CleanCo,396.3,0.0,0.0,0.0,0.0
+2026-12-12,daytime,QLD1,Iberdrola Australia Energy Markets,180.0,165.0,165.0,165.0,0.0
+2026-12-12,daytime,QLD1,InterGen,389.6,0.0,0.0,0.0,0.0
+2026-12-12,daytime,QLD1,NEOEN,510.0,361.3,0.0,0.0,0.0
+2026-12-12,daytime,QLD1,Origin Energy,587.8,414.6,414.6,414.6,0.0
+2026-12-12,daytime,QLD1,Stanwell Corp,2776.2,250.8,250.8,250.8,0.0
+2026-12-12,daytime,QLD1,Supernode Operations,518.5,384.3,284.3,284.3,0.0
+2026-12-12,daytime,QLD1,Woolooga BESS Fund,221.8,221.7,78.5,78.5,0.0
+2026-12-12,daytime,SA1,AGL,389.4,292.6,292.6,292.6,0.0
+2026-12-12,daytime,SA1,AGL SA Generation,197.8,125.3,125.3,125.3,0.0
+2026-12-12,daytime,SA1,Bungama Project (Solar) Operations Pty Ltd ATF Bungama Project (Solar) Operation,145.9,97.4,61.5,0.0,0.0
+2026-12-12,daytime,SA1,ENGIE,251.8,189.6,189.6,189.6,0.0
+2026-12-12,daytime,SA1,Energy Australia,160.7,124.2,124.2,124.2,0.0
+2026-12-12,daytime,SA1,Epic Energy,100.0,47.4,46.9,0.0,0.0
+2026-12-12,daytime,SA1,NEOEN,251.4,249.8,58.0,52.6,0.0
+2026-12-12,daytime,SA1,Nexif Energy,129.4,112.7,103.1,41.2,0.0
+2026-12-12,daytime,SA1,Origin Energy,284.9,262.4,262.4,262.4,0.0
+2026-12-12,daytime,SA1,Pacific Hydro Clements Gap BESS,50.1,15.1,5.6,5.6,0.0
+2026-12-12,daytime,SA1,Snowy Hydro,122.0,122.0,122.0,122.0,0.0
+2026-12-12,daytime,SA1,Zen Energy,111.0,87.5,0.0,0.0,0.0
+2026-12-12,daytime,TAS1,Aurora Energy,73.0,73.0,73.0,73.0,0.0
+2026-12-12,daytime,TAS1,Hydro Tas,1573.2,0.0,0.0,0.0,1.0
+2026-12-12,daytime,VIC1,AGL,2007.3,445.6,191.0,191.0,0.0
+2026-12-12,daytime,VIC1,Alinta Energy,1146.7,13.9,13.9,13.9,0.0
+2026-12-12,daytime,VIC1,ENGIE,150.0,0.0,0.0,0.0,0.0
+2026-12-12,daytime,VIC1,Energy Australia,1527.5,457.2,447.4,447.4,0.0
+2026-12-12,daytime,VIC1,Equis Energy (Aust),399.3,254.2,254.2,0.0,0.0
+2026-12-12,daytime,VIC1,Mornington BESS Project,240.0,0.0,0.0,0.0,0.0
+2026-12-12,daytime,VIC1,NEOEN,61.9,51.2,42.5,0.0,0.0
+2026-12-12,daytime,VIC1,Origin Energy,764.8,692.5,692.5,692.5,0.0
+2026-12-12,daytime,VIC1,SEC Energy,200.0,162.5,0.0,0.0,0.0
+2026-12-12,daytime,VIC1,Shell Energy Retail,380.8,322.5,146.5,146.5,0.0
+2026-12-12,daytime,VIC1,Snowy Hydro,1666.8,1545.9,1530.5,1530.5,0.0
+2026-12-12,daytime,VIC1,Terrang BESS Asset Co,100.0,12.5,12.5,4.2,0.0
+2026-12-12,evening,NSW1,AGL,1396.0,12.9,12.9,12.9,0.0
+2026-12-12,evening,NSW1,AGL Liddell BESS,497.0,364.9,54.3,54.3,0.0
+2026-12-12,evening,NSW1,Akaysha,847.0,415.0,116.4,116.4,0.0
+2026-12-12,evening,NSW1,Delta Electricity,1320.0,120.0,120.0,120.0,0.0
+2026-12-12,evening,NSW1,Energy Australia,1810.5,315.0,315.0,315.0,0.0
+2026-12-12,evening,NSW1,Iberdrola Australia Energy Markets,51.9,0.0,0.0,0.0,0.0
+2026-12-12,evening,NSW1,Iberdrola Australia Wallgrove,50.0,11.9,2.4,2.4,0.0
+2026-12-12,evening,NSW1,Limondale Battery,50.0,0.0,0.0,0.0,0.0
+2026-12-12,evening,NSW1,NEOEN,100.0,61.8,0.0,0.0,0.0
+2026-12-12,evening,NSW1,NESF BESS 1,200.0,24.7,6.3,6.3,0.0
+2026-12-12,evening,NSW1,Orana ProjectCo,415.0,9.9,9.9,9.9,0.0
+2026-12-12,evening,NSW1,Origin Energy,2759.6,235.9,180.0,180.0,0.0
+2026-12-12,evening,NSW1,Shell Energy Retail,60.0,57.6,25.4,25.4,0.0
+2026-12-12,evening,NSW1,Smithfield BESS,65.0,3.1,0.0,0.0,0.0
+2026-12-12,evening,NSW1,Snowy Hydro,3252.8,1566.1,1396.1,1396.1,0.0
+2026-12-12,evening,NSW1,Williamsdale BESS Project Co,207.4,30.2,0.0,0.0,0.0
+2026-12-12,evening,QLD1,AGL Sales (Queensland Electricity),97.0,71.6,0.0,0.0,0.0
+2026-12-12,evening,QLD1,Akaysha,149.8,15.8,3.6,3.6,0.0
+2026-12-12,evening,QLD1,Alinta Energy,514.7,349.1,180.7,180.7,0.0
+2026-12-12,evening,QLD1,Arrow Energy,464.4,311.0,311.0,311.0,0.0
+2026-12-12,evening,QLD1,Brendale Battery ProjectCo,202.9,17.7,4.9,4.9,0.0
+2026-12-12,evening,QLD1,CS Energy,2290.5,222.1,32.9,32.9,0.0
+2026-12-12,evening,QLD1,Callide Power Trading,832.6,39.1,39.1,39.1,0.0
+2026-12-12,evening,QLD1,CleanCo,956.9,58.3,9.4,9.4,0.0
+2026-12-12,evening,QLD1,ERM Power,308.3,219.7,219.7,198.3,0.0
+2026-12-12,evening,QLD1,Genex,50.0,25.4,25.4,5.7,0.0
+2026-12-12,evening,QLD1,Iberdrola Australia Energy Markets,180.0,4.3,0.0,0.0,0.0
+2026-12-12,evening,QLD1,InterGen,407.1,0.0,0.0,0.0,0.0
+2026-12-12,evening,QLD1,NEOEN,510.0,265.5,0.0,0.0,0.0
+2026-12-12,evening,QLD1,Origin Energy,864.4,417.6,417.6,417.6,0.0
+2026-12-12,evening,QLD1,Stanwell Corp,3390.0,673.5,673.5,673.5,0.0
+2026-12-12,evening,QLD1,Supernode Operations,520.0,126.3,126.3,126.3,0.0
+2026-12-12,evening,QLD1,Woolooga BESS Fund,221.7,125.5,0.1,0.1,0.0
+2026-12-12,evening,SA1,AGL,545.7,212.4,212.4,212.4,0.0
+2026-12-12,evening,SA1,AGL SA Generation,210.0,0.0,0.0,0.0,0.0
+2026-12-12,evening,SA1,Bungama Project (Solar) Operations Pty Ltd ATF Bungama Project (Solar) Operation,150.0,139.3,59.5,4.8,0.0
+2026-12-12,evening,SA1,ENGIE,662.5,192.8,191.9,191.9,0.0
+2026-12-12,evening,SA1,Energy Australia,148.6,0.0,0.0,0.0,0.0
+2026-12-12,evening,SA1,Epic Energy,100.0,98.3,82.9,0.0,0.0
+2026-12-12,evening,SA1,Iberdrola Australia Energy Markets,126.1,22.7,11.9,1.0,0.0
+2026-12-12,evening,SA1,NEOEN,266.1,227.6,112.0,90.3,0.0
+2026-12-12,evening,SA1,Nexif Energy,129.7,79.7,0.0,0.0,0.0
+2026-12-12,evening,SA1,Origin Energy,449.0,204.6,204.6,204.6,0.0
+2026-12-12,evening,SA1,Pacific Hydro Clements Gap BESS,60.0,40.7,11.4,11.4,0.0
+2026-12-12,evening,SA1,Snowy Hydro,120.2,119.8,79.1,79.1,0.0
+2026-12-12,evening,SA1,Zen Energy,111.0,82.9,0.0,0.0,0.0
+2026-12-12,evening,TAS1,Aurora Energy,70.6,22.6,22.6,22.6,0.0
+2026-12-12,evening,TAS1,Hydro Tas,1560.0,118.9,54.3,54.3,1.0
+2026-12-12,evening,VIC1,AGL,1936.4,27.7,14.6,14.6,0.0
+2026-12-12,evening,VIC1,Alinta Energy,1133.4,0.0,0.0,0.0,0.0
+2026-12-12,evening,VIC1,ENGIE,89.9,19.6,2.2,1.4,0.0
+2026-12-12,evening,VIC1,Energy Australia,1489.4,282.6,274.7,274.7,0.0
+2026-12-12,evening,VIC1,Equis Energy (Aust),400.0,273.2,273.2,2.4,0.0
+2026-12-12,evening,VIC1,Mornington BESS Project,220.0,47.7,5.7,5.7,0.0
+2026-12-12,evening,VIC1,NEOEN,56.0,14.3,2.1,0.0,0.0
+2026-12-12,evening,VIC1,Origin Energy,779.4,181.7,181.7,181.7,0.0
+2026-12-12,evening,VIC1,SEC Energy,200.0,22.6,0.0,0.0,0.0
+2026-12-12,evening,VIC1,Shell Energy Retail,385.0,261.0,48.1,48.1,0.0
+2026-12-12,evening,VIC1,Snowy Hydro,1670.8,1005.4,1005.4,1005.4,0.0
+2026-12-12,evening,VIC1,Terrang BESS Asset Co,100.0,10.3,10.3,0.0,0.0
+2026-12-12,late,NSW1,AGL,1381.0,0.0,0.0,0.0,0.0
+2026-12-12,late,NSW1,AGL Liddell BESS,145.5,83.4,0.0,0.0,0.0
+2026-12-12,late,NSW1,Akaysha,494.1,379.0,327.9,327.9,0.0
+2026-12-12,late,NSW1,Delta Electricity,1309.0,109.0,109.0,109.0,0.0
+2026-12-12,late,NSW1,Energy Australia,1775.0,315.0,315.0,315.0,0.0
+2026-12-12,late,NSW1,Iberdrola Australia Energy Markets,108.0,0.0,0.0,0.0,0.0
+2026-12-12,late,NSW1,Limondale Battery,50.0,0.0,0.0,0.0,0.0
+2026-12-12,late,NSW1,NEOEN,73.4,52.7,0.0,0.0,0.0
+2026-12-12,late,NSW1,Orana ProjectCo,176.2,55.0,0.0,0.0,0.0
+2026-12-12,late,NSW1,Origin Energy,2397.1,267.4,254.0,254.0,0.0
+2026-12-12,late,NSW1,Shell Energy Retail,60.0,55.0,40.0,40.0,0.0
+2026-12-12,late,NSW1,Snowy Hydro,3256.6,1603.5,1502.3,1502.3,0.0
+2026-12-12,late,NSW1,Williamsdale BESS Project Co,224.4,199.2,0.5,0.5,0.0
+2026-12-12,late,QLD1,Alinta Energy,516.7,349.3,181.7,181.7,0.0
+2026-12-12,late,QLD1,Arrow Energy,470.6,348.9,348.9,348.9,0.0
+2026-12-12,late,QLD1,Brendale Battery ProjectCo,141.6,136.9,0.2,0.2,0.0
+2026-12-12,late,QLD1,CS Energy,2040.4,55.1,30.0,30.0,0.0
+2026-12-12,late,QLD1,Callide Power Trading,844.0,42.0,42.0,42.0,0.0
+2026-12-12,late,QLD1,CleanCo,740.7,84.7,8.3,8.3,0.0
+2026-12-12,late,QLD1,ERM Power,314.6,157.3,157.3,142.3,0.0
+2026-12-12,late,QLD1,Iberdrola Australia Energy Markets,179.7,95.0,0.0,0.0,0.0
+2026-12-12,late,QLD1,InterGen,415.0,0.0,0.0,0.0,0.0
+2026-12-12,late,QLD1,NEOEN,227.1,139.4,0.0,0.0,0.0
+2026-12-12,late,QLD1,Origin Energy,875.9,451.0,451.0,451.0,0.0
+2026-12-12,late,QLD1,Stanwell Corp,3224.3,341.9,341.9,341.9,0.2
+2026-12-12,late,QLD1,Woolooga BESS Fund,218.1,204.9,19.7,19.7,0.0
+2026-12-12,late,SA1,AGL,326.1,20.6,20.6,20.6,0.0
+2026-12-12,late,SA1,AGL SA Generation,210.0,0.0,0.0,0.0,0.0
+2026-12-12,late,SA1,Bungama Project (Solar) Operations Pty Ltd ATF Bungama Project (Solar) Operation,150.0,115.2,0.0,0.0,0.0
+2026-12-12,late,SA1,ENGIE,681.6,211.6,200.1,200.1,0.0
+2026-12-12,late,SA1,Energy Australia,163.6,58.6,58.6,58.6,0.0
+2026-12-12,late,SA1,Epic Energy,100.0,81.7,17.9,0.0,0.0
+2026-12-12,late,SA1,Iberdrola Australia Energy Markets,135.6,20.0,8.0,0.0,0.0
+2026-12-12,late,SA1,NEOEN,209.8,204.5,100.0,100.0,0.0
+2026-12-12,late,SA1,Nexif Energy,123.1,68.7,58.6,33.6,0.0
+2026-12-12,late,SA1,Origin Energy,466.3,265.6,265.6,265.6,0.0
+2026-12-12,late,SA1,Pacific Hydro Clements Gap BESS,60.0,8.6,0.0,0.0,0.0
+2026-12-12,late,SA1,Snowy Hydro,118.0,118.0,91.9,91.9,0.0
+2026-12-12,late,SA1,Zen Energy,111.0,91.0,0.0,0.0,0.0
+2026-12-12,late,TAS1,Aurora Energy,70.0,0.0,0.0,0.0,0.0
+2026-12-12,late,TAS1,Hydro Tas,1560.0,220.5,220.5,220.5,1.0
+2026-12-12,late,VIC1,AGL,1987.0,57.6,57.6,7.1,0.0
+2026-12-12,late,VIC1,Alinta Energy,1136.0,0.0,0.0,0.0,0.0
+2026-12-12,late,VIC1,Energy Australia,1487.0,424.3,424.3,424.3,0.0
+2026-12-12,late,VIC1,Equis Energy (Aust),399.8,296.0,296.0,20.0,0.0
+2026-12-12,late,VIC1,Origin Energy,822.3,200.0,200.0,200.0,0.0
+2026-12-12,late,VIC1,SEC Energy,199.6,124.6,0.0,0.0,0.0
+2026-12-12,late,VIC1,Shell Energy Retail,385.0,245.0,90.0,90.0,0.0
+2026-12-12,late,VIC1,Snowy Hydro,1681.8,1261.5,1258.5,1258.5,0.0
+2026-12-12,late,VIC1,Terrang BESS Asset Co,58.1,9.0,9.0,0.0,0.0
+2026-12-12,overnight,NSW1,AGL,1571.0,0.0,0.0,0.0,0.0
+2026-12-12,overnight,NSW1,Akaysha,361.8,361.8,49.5,49.5,0.0
+2026-12-12,overnight,NSW1,Delta Electricity,1300.0,100.0,100.0,100.0,0.0
+2026-12-12,overnight,NSW1,Energy Australia,1775.0,315.0,315.0,315.0,0.0
+2026-12-12,overnight,NSW1,Limondale Battery,50.0,4.2,0.0,0.0,0.0
+2026-12-12,overnight,NSW1,NEOEN,65.4,59.9,0.0,0.0,0.0
+2026-12-12,overnight,NSW1,NESF BESS 1,52.0,48.1,8.5,8.5,0.0
+2026-12-12,overnight,NSW1,Origin Energy,2230.0,301.0,300.0,300.0,0.0
+2026-12-12,overnight,NSW1,Shell Energy Retail,60.0,55.0,40.0,40.0,0.0
+2026-12-12,overnight,NSW1,Snowy Hydro,3266.7,2074.4,1974.7,1974.7,0.0
+2026-12-12,overnight,NSW1,Williamsdale BESS Project Co,225.0,225.0,1.6,1.6,0.0
+2026-12-12,overnight,QLD1,AGL Sales (Queensland Electricity),59.4,56.8,0.0,0.0,0.0
+2026-12-12,overnight,QLD1,Akaysha,52.4,26.1,6.0,6.0,0.0
+2026-12-12,overnight,QLD1,Alinta Energy,521.1,373.2,182.9,182.9,0.0
+2026-12-12,overnight,QLD1,Arrow Energy,476.8,396.8,396.8,396.8,0.0
+2026-12-12,overnight,QLD1,Brendale Battery ProjectCo,205.0,205.0,0.0,0.0,0.0
+2026-12-12,overnight,QLD1,CS Energy,2000.0,30.0,30.0,30.0,0.0
+2026-12-12,overnight,QLD1,Callide Power Trading,844.0,42.0,42.0,42.0,0.0
+2026-12-12,overnight,QLD1,CleanCo,618.8,247.8,0.0,0.0,0.0
+2026-12-12,overnight,QLD1,ERM Power,82.8,42.8,42.8,39.0,0.0
+2026-12-12,overnight,QLD1,Iberdrola Australia Energy Markets,157.8,157.4,0.0,0.0,0.0
+2026-12-12,overnight,QLD1,InterGen,527.3,0.0,0.0,0.0,0.0
+2026-12-12,overnight,QLD1,NEOEN,255.1,174.4,0.0,0.0,0.0
+2026-12-12,overnight,QLD1,Origin Energy,652.9,484.4,484.4,484.4,0.0
+2026-12-12,overnight,QLD1,Stanwell Corp,3100.0,243.8,226.2,226.2,0.0
+2026-12-12,overnight,QLD1,Woolooga BESS Fund,218.9,213.8,4.6,4.6,0.0
+2026-12-12,overnight,SA1,AGL,300.0,146.2,146.2,146.2,0.0
+2026-12-12,overnight,SA1,AGL SA Generation,210.0,0.0,0.0,0.0,0.0
+2026-12-12,overnight,SA1,Bungama Project (Solar) Operations Pty Ltd ATF Bungama Project (Solar) Operation,150.0,136.7,0.0,0.0,0.0
+2026-12-12,overnight,SA1,ENGIE,695.0,225.0,205.0,205.0,0.0
+2026-12-12,overnight,SA1,Energy Australia,165.0,165.0,165.0,165.0,0.0
+2026-12-12,overnight,SA1,Epic Energy,100.0,66.9,25.0,0.0,0.0
+2026-12-12,overnight,SA1,Iberdrola Australia Energy Markets,79.5,18.0,0.0,0.0,0.0
+2026-12-12,overnight,SA1,NEOEN,213.4,199.6,96.7,96.7,0.0
+2026-12-12,overnight,SA1,Nexif Energy,138.2,126.5,125.8,49.4,0.0
+2026-12-12,overnight,SA1,Origin Energy,478.5,301.6,301.6,301.6,0.0
+2026-12-12,overnight,SA1,Pacific Hydro Clements Gap BESS,60.0,0.0,0.0,0.0,0.0
+2026-12-12,overnight,SA1,Snowy Hydro,118.0,118.0,116.8,116.8,0.0
+2026-12-12,overnight,SA1,Zen Energy,111.0,110.2,0.0,0.0,0.0
+2026-12-12,overnight,TAS1,Aurora Energy,68.7,5.0,5.0,5.0,0.0
+2026-12-12,overnight,TAS1,Hydro Tas,1533.8,155.6,154.9,154.9,1.0
+2026-12-12,overnight,VIC1,AGL,1987.0,208.5,111.6,10.6,0.0
+2026-12-12,overnight,VIC1,Alinta Energy,1136.0,0.0,0.0,0.0,0.0
+2026-12-12,overnight,VIC1,Energy Australia,1487.1,447.0,447.0,447.0,0.0
+2026-12-12,overnight,VIC1,Equis Energy (Aust),399.7,361.4,361.4,191.0,0.0
+2026-12-12,overnight,VIC1,Origin Energy,529.0,263.5,263.5,263.5,0.0
+2026-12-12,overnight,VIC1,SEC Energy,199.9,199.9,0.0,0.0,0.0
+2026-12-12,overnight,VIC1,Shell Energy Retail,385.0,256.9,90.0,90.0,0.0
+2026-12-12,overnight,VIC1,Snowy Hydro,1685.6,1111.0,1108.4,1108.4,0.0
