@@ -7688,5 +7688,35 @@
     "start": "2027-03-05",
     "end": "2027-04-08",
     "found_at": "2026-12-14T04:02:02.999274"
+  },
+  {
+    "duid": "LYA1",
+    "station": "Loy Yang A",
+    "owner": "AGL Loy Yang Marketing Pty Ltd",
+    "region": "VIC1",
+    "delta": -310,
+    "start": "2026-12-16",
+    "end": "2026-12-17",
+    "found_at": "2026-12-14T04:34:54.319526"
+  },
+  {
+    "duid": "TUMUT3",
+    "station": "Tumut3",
+    "owner": "Snowy Hydro Ltd",
+    "region": "NSW1",
+    "delta": 165,
+    "start": "2026-12-19",
+    "end": "2026-12-20",
+    "found_at": "2026-12-14T04:34:54.319526"
+  },
+  {
+    "duid": "TUMUT3",
+    "station": "Tumut3",
+    "owner": "Snowy Hydro Ltd",
+    "region": "NSW1",
+    "delta": 164,
+    "start": "2026-12-19",
+    "end": "2026-12-19",
+    "found_at": "2026-12-14T04:34:54.319526"
   }
 ]
