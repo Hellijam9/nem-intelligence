@@ -7848,5 +7848,15 @@
     "start": "2029-08-17",
     "end": "2029-11-01",
     "found_at": "2026-12-15T07:02:31.865475"
+  },
+  {
+    "duid": "CPP_3",
+    "station": "Callide C",
+    "owner": "Joint Venture; Callide Energy Pty Ltd and IG Power (Callide) Ltd.",
+    "region": "QLD1",
+    "delta": -234,
+    "start": "2026-12-17",
+    "end": "2026-12-17",
+    "found_at": "2026-12-15T07:23:18.658379"
   }
 ]
