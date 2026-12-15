@@ -7838,5 +7838,15 @@
     "start": "2027-03-05",
     "end": "2027-03-11",
     "found_at": "2026-12-15T04:02:24.321954"
+  },
+  {
+    "duid": "TARONG#1",
+    "station": "Tarong",
+    "owner": "Stanwell Corporation Limited",
+    "region": "QLD1",
+    "delta": 350,
+    "start": "2029-08-17",
+    "end": "2029-11-01",
+    "found_at": "2026-12-15T07:02:31.865475"
   }
 ]
