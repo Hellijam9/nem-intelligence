@@ -7808,5 +7808,15 @@
     "start": "2026-12-16",
     "end": "2026-12-16",
     "found_at": "2026-12-15T02:34:28.835972"
+  },
+  {
+    "duid": "VP5",
+    "station": "Vales Pt",
+    "owner": "Delta Electricity",
+    "region": "NSW1",
+    "delta": -230,
+    "start": "2026-12-18",
+    "end": "2026-12-18",
+    "found_at": "2026-12-15T03:34:13.726164"
   }
 ]
