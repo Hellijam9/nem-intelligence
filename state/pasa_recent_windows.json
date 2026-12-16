@@ -7878,5 +7878,25 @@
     "start": "2026-12-17",
     "end": "2026-12-17",
     "found_at": "2026-12-16T00:34:02.148409"
+  },
+  {
+    "duid": "HUNTER1",
+    "station": "Hunter Power Station",
+    "owner": "Snowy Hydro Limited",
+    "region": "NSW1",
+    "delta": -330,
+    "start": "2026-12-23",
+    "end": "2027-01-15",
+    "found_at": "2026-12-16T01:02:34.984202"
+  },
+  {
+    "duid": "JBUTTERS",
+    "station": "John Butters",
+    "owner": "Hydro-Electric Corporation",
+    "region": "TAS1",
+    "delta": -144,
+    "start": "2028-01-17",
+    "end": "2028-02-17",
+    "found_at": "2026-12-16T01:02:34.984202"
   }
 ]
