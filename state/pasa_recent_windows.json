@@ -7918,5 +7918,25 @@
     "start": "2026-12-24",
     "end": "2027-01-03",
     "found_at": "2026-12-16T05:41:52.270609"
+  },
+  {
+    "duid": "GSTONE4",
+    "station": "Gladstone",
+    "owner": "Gladstone Power Station Participants",
+    "region": "QLD1",
+    "delta": 280,
+    "start": "2026-12-19",
+    "end": "2026-12-20",
+    "found_at": "2026-12-17T02:34:05.937031"
+  },
+  {
+    "duid": "SWANBBF1",
+    "station": "",
+    "owner": "",
+    "region": "",
+    "delta": -242,
+    "start": "2026-12-18",
+    "end": "2026-12-18",
+    "found_at": "2026-12-17T02:34:05.937031"
   }
 ]
