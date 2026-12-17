@@ -7968,5 +7968,55 @@
     "start": "2026-12-19",
     "end": "2026-12-21",
     "found_at": "2026-12-17T03:07:00.387110"
+  },
+  {
+    "duid": "GSTONE4",
+    "station": "Gladstone",
+    "owner": "Gladstone Power Station Participants",
+    "region": "QLD1",
+    "delta": 280,
+    "start": "2026-12-20",
+    "end": "2026-12-20",
+    "found_at": "2026-12-17T04:02:53.405227"
+  },
+  {
+    "duid": "BRAEMAR1",
+    "station": "Braemar Power",
+    "owner": "Braemar Power Project Pty Ltd",
+    "region": "QLD1",
+    "delta": -181,
+    "start": "2027-04-24",
+    "end": "2027-04-26",
+    "found_at": "2026-12-17T04:02:53.405227"
+  },
+  {
+    "duid": "BRAEMAR2",
+    "station": "Braemar Power",
+    "owner": "Braemar Power Project Pty Ltd",
+    "region": "QLD1",
+    "delta": 181,
+    "start": "2027-05-01",
+    "end": "2027-06-18",
+    "found_at": "2026-12-17T04:02:53.405227"
+  },
+  {
+    "duid": "KIDSPHG1",
+    "station": "",
+    "owner": "",
+    "region": "QLD1",
+    "delta": -125,
+    "start": "2027-07-22",
+    "end": "2027-09-15",
+    "found_at": "2026-12-17T04:02:53.405227"
+  },
+  {
+    "duid": "KIDSPHG2",
+    "station": "",
+    "owner": "",
+    "region": "QLD1",
+    "delta": -125,
+    "start": "2027-07-22",
+    "end": "2027-09-15",
+    "found_at": "2026-12-17T04:02:53.405227"
   }
 ]
