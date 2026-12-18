@@ -8078,5 +8078,95 @@
     "start": "2026-12-21",
     "end": "2026-12-22",
     "found_at": "2026-12-18T05:34:14.859499"
+  },
+  {
+    "duid": "ER01",
+    "station": "Eraring",
+    "owner": "Origin Energy Eraring Pty Ltd",
+    "region": "NSW1",
+    "delta": -680,
+    "start": "2026-12-23",
+    "end": "2027-01-04",
+    "found_at": "2026-12-18T07:03:02.731917"
+  },
+  {
+    "duid": "SWANBBF1",
+    "station": "",
+    "owner": "",
+    "region": "QLD1",
+    "delta": -216,
+    "start": "2026-12-20",
+    "end": "2026-12-21",
+    "found_at": "2026-12-18T07:03:02.731917"
+  },
+  {
+    "duid": "BRAEMAR1",
+    "station": "Braemar Power",
+    "owner": "Braemar Power Project Pty Ltd",
+    "region": "QLD1",
+    "delta": -181,
+    "start": "2027-05-10",
+    "end": "2027-05-14",
+    "found_at": "2026-12-18T07:03:02.731917"
+  },
+  {
+    "duid": "BRAEMAR1",
+    "station": "Braemar Power",
+    "owner": "Braemar Power Project Pty Ltd",
+    "region": "QLD1",
+    "delta": 181,
+    "start": "2027-04-19",
+    "end": "2027-04-26",
+    "found_at": "2026-12-18T07:03:02.731917"
+  },
+  {
+    "duid": "BRAEMAR2",
+    "station": "Braemar Power",
+    "owner": "Braemar Power Project Pty Ltd",
+    "region": "QLD1",
+    "delta": -181,
+    "start": "2027-05-17",
+    "end": "2027-05-21",
+    "found_at": "2026-12-18T07:03:02.731917"
+  },
+  {
+    "duid": "BRAEMAR2",
+    "station": "Braemar Power",
+    "owner": "Braemar Power Project Pty Ltd",
+    "region": "QLD1",
+    "delta": 181,
+    "start": "2027-04-26",
+    "end": "2027-04-30",
+    "found_at": "2026-12-18T07:03:02.731917"
+  },
+  {
+    "duid": "BRAEMAR3",
+    "station": "Braemar Power",
+    "owner": "Braemar Power Project Pty Ltd",
+    "region": "QLD1",
+    "delta": -181,
+    "start": "2027-04-12",
+    "end": "2027-05-03",
+    "found_at": "2026-12-18T07:03:02.731917"
+  },
+  {
+    "duid": "SMFBESS1",
+    "station": "",
+    "owner": "",
+    "region": "SA1",
+    "delta": -120,
+    "start": "2026-12-22",
+    "end": "2027-01-14",
+    "found_at": "2026-12-18T07:03:02.731917"
+  },
+  {
+    "duid": "SMFBESS2",
+    "station": "",
+    "owner": "",
+    "region": "SA1",
+    "delta": -120,
+    "start": "2026-12-22",
+    "end": "2027-01-14",
+    "found_at": "2026-12-18T07:03:02.731917"
   }
 ]
