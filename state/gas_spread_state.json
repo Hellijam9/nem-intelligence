@@ -1,16 +1,16 @@
 {
-  "checked_at": "2026-12-17T18:32:59.253493",
+  "checked_at": "2026-12-18T18:32:10.337253",
   "domestic_prices": {
-    "Adelaide": 13.54,
-    "Brisbane": 13.3501,
-    "Sydney": 13.6,
+    "Adelaide": 13.2401,
+    "Brisbane": 13.2501,
+    "Sydney": 13.2967,
     "Wallumbilla": 12.95
   },
-  "domestic_avg": 13.360025,
-  "jkm_usd_mmbtu": 20.255,
+  "domestic_avg": 13.184225,
+  "jkm_usd_mmbtu": 20.93,
   "audusd_fx_rate": 0.64404,
-  "jkm_aud_gj": 29.810341178655708,
-  "spread_aud_gj": 16.450316178655708,
+  "jkm_aud_gj": 30.80377392590788,
+  "spread_aud_gj": 17.61954892590788,
   "jkm_is_live": true,
   "fx_is_live": true,
   "benchmark_last_updated": "2026-07-28"
