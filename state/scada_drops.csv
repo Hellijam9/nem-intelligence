@@ -1561,3 +1561,4 @@ date,time,duid,region,station,previous_mw,current_mw,drop_mw
 2026-12-18,00:10:00,HUNTER2,NSW1,Hunter Power Station,335.70782,197.8466,-137.86122000000003
 2026-12-18,00:15:00,HUNTER2,NSW1,Hunter Power Station,197.8466,30.68275,-167.16385
 2026-12-18,13:35:00,LYA2,VIC1,Loy Yang A,304.0,0.0,-304.0
+2026-12-18,16:15:00,W/HOE#2,QLD1,Wivenhoe,165.2,0.0,-165.2
