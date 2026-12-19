@@ -1,1 +1,31 @@
-[bid_stack] Bidmove_Complete for 20261219 not published yet - will retry on the next trigger
+[bid_stack] downloading PUBLIC_BIDMOVE_COMPLETE_20261219_0000000555002322.zip
+[bid_stack] bids: 492 DUIDs with energy price bands, 141696 per-interval volume rows; 107 DUIDs bidding to consume
+[bid_stack] dispatch: 169056 unit-interval rows
+[bid_stack] NOTE: 10 DUIDs not yet fuel-classified by AEMO (shown as Unclassified): CABESSA1, CABESSA2, DRXNSB01, DRXNSB02, DRXQFL01, LCWF1, MUGGALB1, MUGGALB2, MVSES1, WEBESS1
+[bid_stack] NOTE: 2 DUIDs have no region in registry/ and were excluded: ['MUGGALB1', 'MUGGALB2']
+[bid_stack] stack: 150899 unit-interval-band rows from 141696 unit-intervals
+[bid_stack] load bids: 25759 unit-interval-band rows
+[bid_stack] interconnector limits: 83 peak intervals
+[bid_stack] price sensitivities: PUBLIC_PREDISPATCH_SENSITIVITIES_20261220090632_0000000555031641.zip (38 half-hours)
+[bid_stack] ST PASA unit availability: PUBLIC_STPASA_DUIDAVAILABILITY_202612200900_0000000555030906.zip
+[bid_stack] forward look: 20 region-blocks
+[bid_stack] dashboard written: /home/runner/work/nem-intelligence/nem-intelligence/docs/bidstack/index.html
+Bid stack 2026-12-19 (evening 17:00-20:30 NEM)
+NSW: peak 19:25 | sub-$300 headroom 5,247MW | most $300+: Snowy Hydro 2,059MW
+QLD: peak 18:55 | sub-$300 headroom 3,202MW | most $300+: Arrow Energy 468MW
+VIC: peak 19:55 | sub-$300 headroom 3,598MW | most $300+: Snowy Hydro 1,740MW
+SA: peak 19:40 | sub-$300 headroom 1,581MW | most $300+: AGL 320MW
+TAS: peak 19:40 | sub-$300 headroom 264MW | most $300+: Hydro Tas 828MW
+Daytime 09:00-17:00:
+NSW: <=$0 0% of intervals | 7,457MW below $0, 53MW at floor | charge bids 2,908MW
+QLD: <=$0 0% of intervals | 6,729MW below $0, 367MW at floor | charge bids 2,181MW
+VIC: <=$0 100% of intervals | 5,625MW below $0, 0MW at floor | charge bids 1,977MW
+SA: <=$0 100% of intervals | 1,447MW below $0, 40MW at floor | charge bids 954MW
+TAS: <=$0 97% of intervals | 469MW below $0, 66MW at floor | charge bids 0MW
+
+- TAS Sun 20 Dec 19:00 (evening peak): forecast demand 1,091MW vs yesterday's offers (capped at today's PASA, wind+solar at forecast 64MW) leaves -203MW of sub-$300 headroom.
+- SA Sun 20 Dec 19:30 (evening peak): predispatch $873, but +100MW of demand takes it to $1,001 and +500MW to $2,026. Predispatch has S>NIL_BWMP_RHBR-T binding ($1,873), N^^N_NIL_LTWG binding ($1,583). With 1,978MW of generation spare on paper, read it as a network limit, not the bids running out.
+- SA Sun 20 Dec 19:30 (evening peak): forecast demand 2,109MW vs yesterday's offers (capped at today's PASA, wind+solar at forecast 1,191MW) leaves 204MW of sub-$300 headroom.
+- SA week ahead (7-day predispatch, indicative): evening highs Tue 22 $21,787.
+- VIC week ahead (7-day predispatch, indicative): evening highs Tue 22 $3,979.
+- NSW evening peak: Snowy Hydro priced 16pp more of its capacity at $300+ than its 20-day norm (60% of 3,453MW).
