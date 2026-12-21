@@ -8268,5 +8268,15 @@
     "start": "2027-03-11",
     "end": "2027-03-17",
     "found_at": "2026-12-21T07:02:44.266356"
+  },
+  {
+    "duid": "ER03",
+    "station": "Eraring",
+    "owner": "Origin Energy Eraring Pty Ltd",
+    "region": "NSW1",
+    "delta": 100,
+    "start": "2026-12-23",
+    "end": "2026-12-24",
+    "found_at": "2026-12-21T23:30:11.902522"
   }
 ]
