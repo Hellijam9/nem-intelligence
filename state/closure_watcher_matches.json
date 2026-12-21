@@ -3,5 +3,10 @@
     "notice_id": 147340,
     "excerpt": "Reason :\r\n\r\nChange Number: CHG0115556\r\n\r\nNotification issued to: Market Notice\r\nNotification Type: Initial\r\nChange Type: Normal\r\nService/ Component: Local Area Network\r\nChange Title: Final notice: Legacy API URLs to be decommissioned 5pm (AEST) 18 December 2026\r\nChange Start Date & Time: 18/12/2026 18:00:00\r\nChange End Date & Time: 18/12/2026 23:59:00\r\nOutage Start Date & Time: \r\nOutage End Date & Time: \r\nEnvironment: Production\r\nParticipant Impact and Requirements: \r\nAEMO will decommission the legacy API URLs today, 5pm (AEST) 18 December 2026. \r\nFrom the time of decommissioning, integrations",
     "found_at": "2026-12-18T18:32:22.100228"
+  },
+  {
+    "notice_id": 147385,
+    "excerpt": "Reason :\r\n\r\nChange Number: CHG0115556\r\n\r\nNotification issued to: Market Notice\r\nNotification Type: Completed\r\nChange Type: Normal\r\nService/Component: Local Area Network\r\nChange Title: Final notice: Legacy API URLs to be decommissioned 5pm (AEST) 18 December 2026\r\n\r\nSupport Information: Report any impacts to the AEMO Information and Support Hub or on External 1300 236 600.\r\n\r\n-------------------------------------------------------------------\r\nEND OF REPORT\r\n-------------------------------------------------------------------",
+    "found_at": "2026-12-21T18:33:24.280848"
   }
 ]
