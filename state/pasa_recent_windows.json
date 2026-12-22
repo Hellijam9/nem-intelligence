@@ -8278,5 +8278,15 @@
     "start": "2026-12-23",
     "end": "2026-12-24",
     "found_at": "2026-12-21T23:30:11.902522"
+  },
+  {
+    "duid": "YWPS2",
+    "station": "Yallourn",
+    "owner": "EnergyAustralia Yallourn Pty Ltd",
+    "region": "VIC1",
+    "delta": -305,
+    "start": "2026-12-23",
+    "end": "2026-12-24",
+    "found_at": "2026-12-22T01:34:05.486347"
   }
 ]
