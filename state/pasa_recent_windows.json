@@ -8288,5 +8288,15 @@
     "start": "2026-12-23",
     "end": "2026-12-24",
     "found_at": "2026-12-22T01:34:05.486347"
+  },
+  {
+    "duid": "URANQ11",
+    "station": "Uranquinty",
+    "owner": "Origin Energy Uranquinty Power Pty Ltd",
+    "region": "NSW1",
+    "delta": -173,
+    "start": "2026-12-24",
+    "end": "2026-12-24",
+    "found_at": "2026-12-22T08:05:52.025905"
   }
 ]
