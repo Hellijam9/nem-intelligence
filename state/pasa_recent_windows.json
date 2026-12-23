@@ -8368,5 +8368,175 @@
     "start": "2026-12-31",
     "end": "2026-12-31",
     "found_at": "2026-12-23T07:02:37.244516"
+  },
+  {
+    "duid": "TUMUT3",
+    "station": "Tumut3",
+    "owner": "Snowy Hydro Ltd",
+    "region": "NSW1",
+    "delta": -600,
+    "start": "2027-08-20",
+    "end": "2027-08-20",
+    "found_at": "2026-12-23T10:03:09.249176"
+  },
+  {
+    "duid": "TUMUT3",
+    "station": "Tumut3",
+    "owner": "Snowy Hydro Ltd",
+    "region": "NSW1",
+    "delta": 600,
+    "start": "2027-07-27",
+    "end": "2027-07-28",
+    "found_at": "2026-12-23T10:03:09.249176"
+  },
+  {
+    "duid": "HUNTER1",
+    "station": "Hunter Power Station",
+    "owner": "Snowy Hydro Limited",
+    "region": "NSW1",
+    "delta": -330,
+    "start": "2027-01-16",
+    "end": "2027-01-22",
+    "found_at": "2026-12-23T10:03:09.249176"
+  },
+  {
+    "duid": "TUMUT3",
+    "station": "Tumut3",
+    "owner": "Snowy Hydro Ltd",
+    "region": "NSW1",
+    "delta": -300,
+    "start": "2027-07-05",
+    "end": "2027-07-06",
+    "found_at": "2026-12-23T10:03:09.249176"
+  },
+  {
+    "duid": "TUMUT3",
+    "station": "Tumut3",
+    "owner": "Snowy Hydro Ltd",
+    "region": "NSW1",
+    "delta": -300,
+    "start": "2027-08-17",
+    "end": "2027-08-19",
+    "found_at": "2026-12-23T10:03:09.249176"
+  },
+  {
+    "duid": "TUMUT3",
+    "station": "Tumut3",
+    "owner": "Snowy Hydro Ltd",
+    "region": "NSW1",
+    "delta": -300,
+    "start": "2027-08-21",
+    "end": "2027-08-24",
+    "found_at": "2026-12-23T10:03:09.249176"
+  },
+  {
+    "duid": "TUMUT3",
+    "station": "Tumut3",
+    "owner": "Snowy Hydro Ltd",
+    "region": "NSW1",
+    "delta": -300,
+    "start": "2027-09-13",
+    "end": "2027-09-14",
+    "found_at": "2026-12-23T10:03:09.249176"
+  },
+  {
+    "duid": "TUMUT3",
+    "station": "Tumut3",
+    "owner": "Snowy Hydro Ltd",
+    "region": "NSW1",
+    "delta": -300,
+    "start": "2027-10-02",
+    "end": "2027-10-08",
+    "found_at": "2026-12-23T10:03:09.249176"
+  },
+  {
+    "duid": "TUMUT3",
+    "station": "Tumut3",
+    "owner": "Snowy Hydro Ltd",
+    "region": "NSW1",
+    "delta": 300,
+    "start": "2027-06-02",
+    "end": "2027-06-23",
+    "found_at": "2026-12-23T10:03:09.249176"
+  },
+  {
+    "duid": "TUMUT3",
+    "station": "Tumut3",
+    "owner": "Snowy Hydro Ltd",
+    "region": "NSW1",
+    "delta": 300,
+    "start": "2027-07-26",
+    "end": "2027-07-26",
+    "found_at": "2026-12-23T10:03:09.249176"
+  },
+  {
+    "duid": "TUMUT3",
+    "station": "Tumut3",
+    "owner": "Snowy Hydro Ltd",
+    "region": "NSW1",
+    "delta": 300,
+    "start": "2027-07-29",
+    "end": "2027-08-08",
+    "found_at": "2026-12-23T10:03:09.249176"
+  },
+  {
+    "duid": "TUMUT3",
+    "station": "Tumut3",
+    "owner": "Snowy Hydro Ltd",
+    "region": "NSW1",
+    "delta": 300,
+    "start": "2027-08-31",
+    "end": "2027-09-10",
+    "found_at": "2026-12-23T10:03:09.249176"
+  },
+  {
+    "duid": "TUMUT3",
+    "station": "Tumut3",
+    "owner": "Snowy Hydro Ltd",
+    "region": "NSW1",
+    "delta": 300,
+    "start": "2027-09-25",
+    "end": "2027-09-26",
+    "found_at": "2026-12-23T10:03:09.249176"
+  },
+  {
+    "duid": "TUMUT3",
+    "station": "Tumut3",
+    "owner": "Snowy Hydro Ltd",
+    "region": "NSW1",
+    "delta": 300,
+    "start": "2027-10-11",
+    "end": "2027-10-21",
+    "found_at": "2026-12-23T10:03:09.249176"
+  },
+  {
+    "duid": "LNGS2",
+    "station": "Laverton North",
+    "owner": "Snowy Hydro Ltd",
+    "region": "VIC1",
+    "delta": -171,
+    "start": "2027-06-01",
+    "end": "2027-06-04",
+    "found_at": "2026-12-23T10:03:09.249176"
+  },
+  {
+    "duid": "LNGS1",
+    "station": "Laverton North",
+    "owner": "Snowy Hydro Ltd",
+    "region": "VIC1",
+    "delta": -162,
+    "start": "2027-05-24",
+    "end": "2027-05-28",
+    "found_at": "2026-12-23T10:03:09.249176"
+  },
+  {
+    "duid": "LNGS2",
+    "station": "Laverton North",
+    "owner": "Snowy Hydro Ltd",
+    "region": "VIC1",
+    "delta": -162,
+    "start": "2027-05-31",
+    "end": "2027-05-31",
+    "found_at": "2026-12-23T10:03:09.249176"
   }
 ]
