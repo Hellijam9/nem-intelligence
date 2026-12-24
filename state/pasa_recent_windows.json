@@ -8538,5 +8538,95 @@
     "start": "2027-05-31",
     "end": "2027-05-31",
     "found_at": "2026-12-23T10:03:09.249176"
+  },
+  {
+    "duid": "W/HOE#1",
+    "station": "Wivenhoe",
+    "owner": "CleanCo Queensland Limited",
+    "region": "QLD1",
+    "delta": 285,
+    "start": "2027-11-23",
+    "end": "2027-11-25",
+    "found_at": "2026-12-24T01:03:10.287806"
+  },
+  {
+    "duid": "W/HOE#1",
+    "station": "Wivenhoe",
+    "owner": "CleanCo Queensland Limited",
+    "region": "QLD1",
+    "delta": 285,
+    "start": "2028-04-04",
+    "end": "2028-04-05",
+    "found_at": "2026-12-24T01:03:10.287806"
+  },
+  {
+    "duid": "W/HOE#1",
+    "station": "Wivenhoe",
+    "owner": "CleanCo Queensland Limited",
+    "region": "QLD1",
+    "delta": 285,
+    "start": "2028-11-14",
+    "end": "2028-11-15",
+    "found_at": "2026-12-24T01:03:10.287806"
+  },
+  {
+    "duid": "W/HOE#1",
+    "station": "Wivenhoe",
+    "owner": "CleanCo Queensland Limited",
+    "region": "QLD1",
+    "delta": 285,
+    "start": "2029-05-09",
+    "end": "2029-08-15",
+    "found_at": "2026-12-24T01:03:10.287806"
+  },
+  {
+    "duid": "W/HOE#2",
+    "station": "Wivenhoe",
+    "owner": "CleanCo Queensland Limited",
+    "region": "QLD1",
+    "delta": 285,
+    "start": "2027-05-05",
+    "end": "2027-08-11",
+    "found_at": "2026-12-24T01:03:10.287806"
+  },
+  {
+    "duid": "W/HOE#2",
+    "station": "Wivenhoe",
+    "owner": "CleanCo Queensland Limited",
+    "region": "QLD1",
+    "delta": 285,
+    "start": "2028-04-11",
+    "end": "2028-04-12",
+    "found_at": "2026-12-24T01:03:10.287806"
+  },
+  {
+    "duid": "W/HOE#2",
+    "station": "Wivenhoe",
+    "owner": "CleanCo Queensland Limited",
+    "region": "QLD1",
+    "delta": 285,
+    "start": "2028-11-15",
+    "end": "2028-11-16",
+    "found_at": "2026-12-24T01:03:10.287806"
+  },
+  {
+    "duid": "W/HOE#2",
+    "station": "Wivenhoe",
+    "owner": "CleanCo Queensland Limited",
+    "region": "QLD1",
+    "delta": 285,
+    "start": "2029-04-10",
+    "end": "2029-04-11",
+    "found_at": "2026-12-24T01:03:10.287806"
+  },
+  {
+    "duid": "W/HOE#2",
+    "station": "Wivenhoe",
+    "owner": "CleanCo Queensland Limited",
+    "region": "QLD1",
+    "delta": 285,
+    "start": "2029-11-13",
+    "end": "2029-11-15",
+    "found_at": "2026-12-24T01:03:10.287806"
   }
 ]
