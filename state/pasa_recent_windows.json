@@ -8988,5 +8988,25 @@
     "start": "2027-01-03",
     "end": "2027-01-03",
     "found_at": "2026-12-31T00:22:42.003169"
+  },
+  {
+    "duid": "LYA2",
+    "station": "Loy Yang A",
+    "owner": "AGL Loy Yang Marketing Pty Ltd",
+    "region": "VIC1",
+    "delta": -515,
+    "start": "2027-01-03",
+    "end": "2027-01-03",
+    "found_at": "2026-12-31T01:03:24.684850"
+  },
+  {
+    "duid": "KPP_1",
+    "station": "Kogan Creek",
+    "owner": "Kogan Creek Power Station Pty Ltd",
+    "region": "QLD1",
+    "delta": 180,
+    "start": "2027-01-03",
+    "end": "2027-01-04",
+    "found_at": "2026-12-31T01:03:24.684850"
   }
 ]
