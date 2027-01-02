@@ -1797,3 +1797,4 @@ date,time,duid,region,station,previous_mw,current_mw,drop_mw
 2027-01-03,00:10:00,DARTM1,VIC1,Dartmouth,161.8,2.4,-159.4
 2027-01-03,01:45:00,TUMUT3,NSW1,Tumut3,118.34,-0.18,-118.52000000000001
 2027-01-03,02:25:00,MURRAY,VIC1,Murray,105.7,2.9,-102.8
+2027-01-03,05:05:00,W/HOE#1,QLD1,Wivenhoe,165.59,0.0,-165.59
